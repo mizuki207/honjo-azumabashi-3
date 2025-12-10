@@ -1,0 +1,178 @@
+@charset "utf-8";
+@use "mixin" as *;
+@import url("https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&display=swap");
+// ----------------------------------------------------------------------------
+// ----------------------------------------------------------------------------
+// ----------------------------------------------------------------------------
+
+/*** reset ***/
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-indent: 0;
+}
+
+img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  border: none;
+  vertical-align: bottom;
+  border: 0;
+  image-rendering: -webkit-optimize-contrast;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+pre,
+address,
+em,
+strong,
+th,
+ins {
+  font-style: normal;
+}
+
+table {
+  border-collapse: collapse;
+  border: 0;
+}
+
+th {
+  text-align: left;
+}
+th {
+  text-align: left;
+}
+
+input,
+select,
+textarea {
+  vertical-align: middle;
+}
+
+ins,
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+br {
+  letter-spacing: 0;
+}
+hr {
+  height: 0px;
+  margin: 0;
+  border: none;
+  border-top: 1px solid #fff;
+}
+* html hr {
+  /* for -IE6 */
+  margin: 0;
+}
+*:first-child + html hr {
+  /* for IE7 */
+  margin: 0;
+}
+*,
+*:before,
+*:after {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  -o-box-sizing: border-box;
+  -ms-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+/***cleasrfix hack***/
+.hack::after {
+  content: ".";
+  display: block;
+  height: 0;
+  clear: both;
+  visibility: hidden;
+}
+
+/*end hide*/
+.clear {
+  clear: both;
+}
+
+/*** font ***/
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 14px;
+  font-size: 1.4rem;
+  line-height: 1.6;
+  font-feature-settings: "palt";
+  color: #333333;
+}
+#wrapper {
+  background-color: #fff;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+/*family*/
+body {
+  font-family: "Shippori Mincho", "Noto Serif JP", "Cormorant Garamond", serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.2em;
+}
+footer {
+  font-family: "Noto Serif JP", "Cormorant Garamond", serif;
+}
+
+/*** link ***/
+.btn_over {
+  transition: 0.5s;
+  &:hover {
+    opacity: 0.7;
+  }
+}
+
+/*base*/
+.com-content {
+  width: 95%;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+}
+.com-content.main {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+._sp {
+  display: none;
+}
+@media screen and (max-width: 768px) {
+  ._pc {
+    display: none !important;
+  }
+
+  ._sp {
+    display: block !important;
+  }
+
+  body {
+    font-size: 12px;
+    font-size: 1.2rem;
+  }
+}

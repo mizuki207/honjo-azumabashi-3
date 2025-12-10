@@ -1,0 +1,536 @@
+@use 'mixin' as *;
+
+/* Scss Document */
+// ============================================
+// #design - Base styles
+// ============================================
+#design {
+  ._sp767 {
+    @media screen and (max-width: 767px) {
+      display: block;
+    }
+    @media screen and (min-width: 768px) {
+      display: none;
+    }
+  }
+  .com-lead,
+  .com-txt,
+  .com-ttl {
+    color: $color7;
+  }
+  // ============================================
+  // main section
+  // ============================================
+  .main {
+    width: 100%;
+    position: relative;
+  }
+  .main_img {
+    width: 100%;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  }
+
+  .fv-design {
+    @include bgimg('../img/design/fv_bg.webp');
+    padding: 40px 0 0;
+    @media screen and (max-width: $media_sp) {
+      padding: 20px 20px 0;
+    }
+  }
+
+  .fv-design_content {
+    width: 100%;
+    @include w_1200;
+    @include flex_c_c;
+    gap: 0px;
+  }
+
+  .fv_text {
+    max-width: 430px;
+    @media screen and (max-width: $media_sp) {
+      width: 130px;
+    }
+  }
+  // ============================================
+  // facade section
+  // ============================================
+  .facade {
+    background: linear-gradient(135deg, $color2 0%, $color4 50%);
+    position: relative;
+    overflow: hidden;
+    @media screen and (max-width: $media_sp) {
+      padding: 8vw 0;
+    }
+    @media screen and (max-width: 767px) {
+      padding: 40px 0;
+    }
+
+    .facade_content {
+      position: relative;
+      width: 100%;
+      padding: 5vw 0 0;
+
+      @media screen and (min-width: $media_pc) {
+        display: flex;
+        align-items: center;
+      }
+
+      @media screen and (max-width: $media_sp) {
+        display: flex;
+        flex-direction: column;
+        gap: 5vw;
+        padding: 0 5vw;
+      }
+      @media screen and (max-width: 767px) {
+        flex-direction: column;
+        gap: 0;
+        padding: 0;
+        align-items: stretch;
+      }
+    }
+
+    .img_facade_style {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      margin: 0;
+
+      @media screen and (min-width: $media_pc) {
+        width: 100%;
+        height: auto;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+      @media screen and (max-width: 767px) {
+        position: relative;
+        width: 100%;
+        height: auto;
+        order: 0;
+        z-index: 1;
+        margin: 0;
+      }
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+
+        @media screen and (min-width: $media_pc) {
+          object-fit: cover;
+        }
+        @media screen and (max-width: 767px) {
+          width: 100%;
+          height: auto;
+          object-fit: cover;
+        }
+      }
+    }
+
+    // facade_building: 左側に重ねて表示
+    .img_facade {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      order: 2;
+      text-align: center;
+      padding: 0;
+
+      @media screen and (min-width: $media_pc) {
+        position: relative;
+        z-index: 10;
+        width: 40%;
+        max-width: 600px;
+        height: auto;
+        flex-shrink: 1;
+      }
+      @media screen and (max-width: 767px) {
+        position: relative;
+        width: 80%;
+        order: 1;
+        z-index: 2;
+        margin: -20% 0 0 0;
+        padding: 0 20px;
+      }
+      img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        display: block;
+        @media screen and (max-width: 767px) {
+          width: 100%;
+          max-width: 100%;
+          height: auto;
+        }
+      }
+      figcaption {
+        @media screen and (max-width: 767px) {
+          margin-top: 10px;
+          font-size: 12px;
+        }
+      }
+    }
+
+    .com-content {
+      margin: 0;
+
+      @media screen and (min-width: $media_pc) {
+        position: absolute;
+        z-index: 10;
+        bottom: 10%;
+        right: 0;
+        max-width: 740px;
+        text-align: left;
+        flex: 1;
+      }
+
+      @media screen and (max-width: $media_sp) {
+        position: relative;
+        width: 100%;
+        order: 2;
+        text-align: center;
+        padding: 0;
+        z-index: 100;
+      }
+      @media screen and (max-width: 767px) {
+        position: relative;
+        order: 2;
+        width: 100%;
+        padding: 40px 20px;
+        margin: 0;
+        text-align: left;
+        z-index: 100;
+      }
+      figure {
+        max-width: 400px;
+        z-index: 10;
+        @media screen and (max-width: 767px) {
+          max-width: 100%;
+          margin: 0 0 20px 0;
+        }
+      }
+      h2 {
+        margin-bottom: 24px;
+        @media screen and (max-width: $media_sp) {
+          margin-bottom: 20px;
+        }
+        @media screen and (max-width: 767px) {
+          margin-bottom: 15px;
+        }
+      }
+      h3.com-ttl {
+        @media screen and (max-width: 767px) {
+          font-size: clamp(18px, 4vw, 24px);
+          line-height: 1.6;
+          margin-bottom: 15px;
+        }
+      }
+      p.com-lead {
+        @media screen and (max-width: 767px) {
+          font-size: 16px;
+          line-height: 1.8;
+          text-align: left;
+          margin: 0;
+        }
+      }
+    }
+
+    .com-lead {
+      color: $color7;
+    }
+  }
+  .facade,
+  .approach,
+  .hall,
+  .material {
+    .com-ttl {
+      color: $color7;
+      figure {
+        max-width: 400px;
+        margin: 0 auto;
+        @media screen and (max-width: $media_sp) {
+          max-width: 90%;
+        }
+
+        img {
+          width: 100%;
+          max-width: 100%;
+          height: auto;
+          display: block;
+          object-fit: contain;
+        }
+      }
+    }
+
+    .com-txt {
+      font-size: 16px;
+      line-height: calc(30 / 16);
+      letter-spacing: 0.15em;
+      margin-top: 0;
+      text-align: center;
+
+      @media screen and (max-width: $media_sp) {
+        letter-spacing: 0.1em;
+        font-size: 18px;
+        text-align: left;
+      }
+    }
+  }
+
+  // ============================================
+  // approach section
+  // ============================================
+  .approach {
+    .com-content {
+      color: $color8;
+      position: relative;
+      z-index: 100;
+      @media screen and (min-width: $media_lg) {
+        margin: 0 auto;
+        max-width: 100%;
+        width: 100%;
+        &:has(.img_approach) {
+          display: flex;
+          align-items: center;
+          flex-direction: column;
+          max-width: 100%;
+          width: 100%;
+          margin: 0;
+          .img_approach {
+            width: 100vw;
+            max-width: 100vw;
+            margin-left: calc(50% - 50vw);
+            margin-right: calc(50% - 50vw);
+
+            img {
+              width: 100%;
+              max-width: 100%;
+              height: auto;
+              display: block;
+              object-fit: contain;
+            }
+          }
+        }
+      }
+      .com-lead {
+        color: $color7;
+        font-size: 24px;
+        letter-spacing: 0.2em;
+        @media screen and (max-width: $media_sp) {
+          font-size: 20px;
+          text-align: center;
+        }
+      }
+      .com-txt {
+        color: $color7;
+        position: relative;
+        z-index: 101;
+      }
+      .img_approach {
+        @media screen and (min-width: $media_lg) {
+          flex: 1;
+          max-width: 50%;
+          margin: 0;
+        }
+      }
+    }
+    .com-content_wrap {
+      width: 100%;
+      padding: 64px 0 48px;
+      background: linear-gradient(129deg, $color10 0%, $color11 45%, $color12 100%);
+    }
+    .img_approach {
+      width: 100%;
+      max-width: 100%;
+      margin: 0;
+      @media screen and (min-width: $media_lg) {
+        width: 100vw;
+        max-width: 100vw;
+        margin-left: calc(50% - 50vw);
+        margin-right: calc(50% - 50vw);
+      }
+      @media screen and (max-width: $media_sp) {
+        max-width: 100%;
+        margin: 0 auto;
+      }
+
+      img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        display: block;
+        object-fit: contain;
+      }
+    }
+    // 2つ目のセクション（com-contentとimg_approach）を縦並びにする
+    > .com-content:not(:has(.img_approach)) {
+      padding: 86px 5vw;
+      width: 100%;
+      background: linear-gradient(129deg, $color4 0%, $color4 45%, $color9 100%);
+      position: relative;
+      z-index: 100;
+
+      @media screen and (max-width: $media_sp) {
+        padding: 45px 5vw;
+      }
+    }
+    > .com-content:not(:has(.img_approach)) + .img_approach {
+      width: 100%;
+      max-width: 100%;
+      margin: 0;
+      padding: 0;
+    }
+  }
+
+  // ============================================
+  // material section
+  // ============================================
+  .material {
+    position: relative;
+    z-index: 100;
+    background-image: url('../img/design/material_bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 5vw 0;
+    @media screen and (max-width: $media_sp) {
+      padding: 50px 2vw;
+    }
+    &:before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 20%;
+      height: 100%;
+      background-image: url('../img/design/material_bg-tile.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    > * {
+      position: relative;
+      z-index: 101;
+    }
+
+    .com-content {
+      padding: 34px 0;
+      position: relative;
+      z-index: 101;
+      @media screen and (max-width: $media_sp) {
+        padding: 20px 0;
+      }
+    }
+
+    .t_center {
+      position: relative;
+      z-index: 101;
+    }
+
+    h2.com-ttl {
+      position: relative;
+      z-index: 101;
+    }
+
+    .material_ttl {
+      position: relative;
+      z-index: 101;
+      margin-bottom: 24px;
+      font-size: 28px;
+      letter-spacing: 0.2em;
+      line-height: 2;
+      font-weight: bold;
+      @media screen and (max-width: $media_sp) {
+        font-size: 24px;
+        letter-spacing: 0;
+        line-height: 1.5;
+        margin-bottom: 25px;
+      }
+    }
+
+    .material_lead {
+      position: relative;
+      z-index: 101;
+      font-size: 18px;
+      letter-spacing: 0.1em;
+      line-height: 2;
+      @media screen and (max-width: $media_sp) {
+        font-size: 16px;
+        margin-bottom: 25px;
+        line-height: 1.5;
+        text-align: left;
+      }
+    }
+
+    .img_material {
+      position: relative;
+      z-index: 101;
+      width: 100%;
+      max-width: 800px;
+      margin: 5vw auto 0;
+      @media screen and (max-width: $media_sp) {
+        width: 90%;
+        max-width: 100%;
+      }
+      img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+      }
+    }
+  }
+
+  // ============================================
+  // hall section
+  // ============================================
+  .hall {
+    padding-top: 100px;
+    padding-bottom: 80px;
+    font-weight: 600;
+    @media screen and (max-width: $media_sp) {
+      padding-top: 50px;
+    }
+
+    .com-lead {
+      font-size: clamp(22px, 6vw, 28px);
+      letter-spacing: 0.2em;
+    }
+    .com-txt {
+      font-size: 16px;
+      padding-top: 15px;
+      @media screen and (max-width: $media_sp) {
+        // 【修正必要】ガイドライン: !importantの使用を避け、CSSの優先順位を適切に調整してください
+        margin-top: 0.8em !important;
+      }
+    }
+
+    .com-content {
+      padding: 34px 0 60px;
+      @media screen and (max-width: $media_sp) {
+        padding: 20px 0 20px;
+      }
+    }
+    .img_hall {
+      width: 100%;
+      max-width: 540px;
+      margin: 0 auto;
+      @media screen and (max-width: $media_sp) {
+        width: 90%;
+      }
+    }
+  }
+  footer .footer_com-note {
+    // 【修正必要】ガイドライン: !importantの使用を避け、CSSの優先順位を適切に調整してください
+    display: block !important;
+  }
+}

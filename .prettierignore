@@ -1,0 +1,8 @@
+node_modules
+gulp/node_modules
+*.min.js
+*.min.css
+vendor
+wp-content
+*.map
+
