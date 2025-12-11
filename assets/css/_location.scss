@@ -3406,13 +3406,19 @@
     justify-content: center;
     color: #fff;
   }
+  // 特定のラベル用
   .label_d {
-    top: 4.4vw;
+    top: 61px;
     left: 0;
     @media screen and (max-width: 768px) {
       top: 12.1vw;
       left: 0;
     }
+  }
+  .label_d,
+  .label_f,
+  .label_e {
+    background-color: #a31450;
   }
   .nihonbashi_img_caption {
     position: absolute;
