@@ -2907,7 +2907,6 @@
     grid-template-columns: 1fr;
     gap: 4vw;
     @media screen and (min-width: 768px) {
-      padding: 0 3vw;
       grid-template-columns: repeat(3, 1fr);
       gap: 2vw;
     }
