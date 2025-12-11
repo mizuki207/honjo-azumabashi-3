@@ -348,7 +348,7 @@ include(dirname(__FILE__) . '/inc/head.php');
             <div class="nihonbashi_content_wrap">
               <figure class="nihonbashi_img_main nihonbashi_img_last m_left m_left_on">
                 <img src="<?php echo getImagePath_honjo_azumabashi_3('/location/nihonbashi_img_f'); ?>" alt="八重洲二丁目中地区第一種市街地再開発事業 完成予想図" loading="lazy" decoding="async">
-                <span class="nihonbashi_img_label">F</span>
+                <span class="nihonbashi_img_label label_f">F</span>
               </figure>
               <div class="nihonbashi_text_block m_right m_right_on">
                 <h3 class="nihonbashi_ttl">
