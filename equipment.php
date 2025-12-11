@@ -253,7 +253,7 @@ include(dirname(__FILE__) . '/inc/head.php');
 					<li class="m_op m_op_d3">
 						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_bath_06'); ?>" alt="スイッチ付きシャワーヘッド" loading="lazy" decoding="async" /></figure>
 						<p class="name">スイッチ付きシャワーヘッド</p>
-						<p class="txt">手元のスイッチで一時止水でき、節水効果も高まるシャワーヘッドです。</p>
+						<p class="txt">手元のスイッチで一時止水でき、節水効果も高まるシャワーヘッドを採用しました。</p>
 					</li>
 					<li class="m_op m_op_d4">
 						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_bath_07'); ?>" alt="LED照明" loading="lazy" decoding="async" /></figure>

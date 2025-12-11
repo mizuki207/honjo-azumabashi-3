@@ -25,8 +25,7 @@ include(dirname(__FILE__) . '/inc/head.php');
       </div>
     </figure>
     <h2 class="surrounding_lead m_down">
-      未来に向けて進化を続ける、<br class="_sp">
-      東京都心がホームタウン。
+      未来に向けて進化を続ける、<br class="_sp">東京都心がホームタウン。
     </h2>
     <p class="surrounding_txt m_down">
       複数の大規模な再開発が活発に進行する、東京・日本橋エリア。日本のビジネスシーンを牽引する、<br class="_pc">
@@ -101,7 +100,7 @@ include(dirname(__FILE__) . '/inc/head.php');
                 <img src="<?php echo getImagePath_honjo_azumabashi_3('/location/oshiage_planetarium'); ?>" alt="コニカミノルタ プラネタリウム・天空" loading="lazy" decoding="async">
               </figure>
               <h4 class="area_attraction_ttl">コニカミノルタ プラネタリウム"天空"</h4>
-              <p class="area_attraction_desc">時間帯や季節を組み合わせたエンターテイメントプラネタリウム。癒やしのひとときを堪能できます。</p>
+              <p class="area_attraction_desc">幻想的な星空と音楽を組み合わせたエンターテイメントプラネタリウム。癒やしのひとときを満喫できます。</p>
             </div>
             <div class="area_attraction_item m_op m_op_d3">
               <figure class="area_attraction_img">
@@ -224,7 +223,7 @@ include(dirname(__FILE__) . '/inc/head.php');
                 </span>
               </div>
               <p class="nihonbashi_desc">
-                エリア最大規模を誇る面積3.1万㎡以上の敷地に、日本一の高さとなる地上約385mのビル「Torch Tower」を含む4つのビルを建設予定。東京駅前の新しいシンボルが誕生します。
+                エリア最大規模を誇る面積3.1万㎡以上の敷地に、日本一の高さとなる地上約385mのビル「Torch Tower」を含む4つのビルを建設予定。東京駅前の新しいンボルが誕生します。
               </p>
               <p class="nihonbashi_note">
                 ※出典：TOKYO TORCH公式ホームページより。

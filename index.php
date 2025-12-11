@@ -55,8 +55,7 @@ include(dirname(__FILE__) . '/inc/head.php');
             <img src="<?php echo getImagePath_honjo_azumabashi_3('top/top_TokyoTradFuture'); ?>" alt="Tokyo Trad Future">
           </h2>
           <p class="com-ttl">
-            東京の伝統と革新<br class="_sp">
-            浅草と押上を享受する優越。
+            東京の伝統と革新<br class="_sp">浅草と押上を享受する優越。
           </p>
           <p class="com-lead">
             東京スカイツリータウン®を日常使いできる立地に加え、<br class="_pc">国内外から観光客が集まる浅草も徒歩圏。<br>
