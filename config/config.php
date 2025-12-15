@@ -10,7 +10,7 @@ require_once($_SERVER['DOCUMENT_ROOT'] . '/wp-load.php');
 $_url = (empty($_SERVER['HTTPS']) ? 'http://' : 'https://') . $_SERVER['HTTP_HOST'] . $_SERVER["REQUEST_URI"];
 
 // ローカル環境かどうかを判定して適切なパスを設定
-$path = get_stylesheet_directory_uri() . '/reluxia/honjo-azumabashi-3';
+$path = get_stylesheet_directory_uri() . '/reluxia/r76';
 
 // external_link
 $link_request = "https://www.fudealcreation.com/contact";
@@ -22,7 +22,7 @@ $path_css   = $path . '/assets/css';
 $path_js    = $path . '/assets/js';
 $path_img   = $path . '/assets/img';
 
-$path_link  = home_url() . '/reluxia/honjo-azumabashi-3';
+$path_link  = home_url() . '/reluxia/r76';
 
 function h($s)
 {
@@ -43,7 +43,7 @@ function supportsWebp_r75()
 // 画像パスを生成する関数
 function getImagePath_r75($relativePath)
 {
-  $path_img = get_stylesheet_directory_uri() . '/reluxia/honjo-azumabashi-3/assets/img';
+  $path_img = get_stylesheet_directory_uri() . '/reluxia/r76/assets/img';
 
   // サーバーのドキュメントルートからの絶対パスを構築
   // $_SERVER['DOCUMENT_ROOT']を使用せず、物理パスを直接指定
@@ -73,45 +73,10 @@ function getImagePath_r75($relativePath)
   return $path_img . '/' . ltrim($relativePath, '/') . '.jpg';
 }
 
-// 画像パスを生成する関数（getImagePath_honjo_azumabashi_3）
-function getImagePath_honjo_azumabashi_3($relativePath)
-{
-  $path_img = get_stylesheet_directory_uri() . '/reluxia/honjo-azumabashi-3/assets/img';
-
-  // サーバーのドキュメントルートからの絶対パスを構築
-  // WordPressの標準関数を使用してリモート環境でも確実に動作
-  $baseDir = get_stylesheet_directory() . '/reluxia/honjo-azumabashi-3/assets/img/';
-  $relativePath = ltrim($relativePath, '/');
-  $fullPath = $baseDir . $relativePath;
-
-  // ファイルの存在確認をより厳密に行う
-  // 1. SVGのチェック
-  if (is_file($fullPath . '.svg')) {
-    return $path_img . '/' . $relativePath . '.svg';
-  }
-
-  // 2. WebPのチェック（ブラウザがサポートしている場合、かつファイルが存在する場合）
-  if (supportsWebp_r75() && is_file($fullPath . '.webp')) {
-    return $path_img . '/' . $relativePath . '.webp';
-  }
-
-  // 3. その他の形式をチェック（PNG, JPG, JPEGの順）
-  $extensions = ['.png', '.jpg', '.jpeg'];
-  foreach ($extensions as $ext) {
-    $filePath = $fullPath . $ext;
-    if (is_file($filePath)) {
-      return $path_img . '/' . $relativePath . $ext;
-    }
-  }
-
-  // デフォルトのJPG（ファイルが存在しない場合でもパスを返す）
-  return $path_img . '/' . $relativePath . '.jpg';
-}
-
 // OGP画像用の画像パスを生成する関数（webpを優先、SNSクローラー対応）
 function getOgImagePath_r75($relativePath)
 {
-  $path_img = get_stylesheet_directory_uri() . '/reluxia/honjo-azumabashi-3/assets/img';
+  $path_img = get_stylesheet_directory_uri() . '/reluxia/r76/assets/img';
 
   // サーバーのドキュメントルートからの絶対パスを構築
   $baseDir = dirname(__DIR__) . '/assets/img/';
@@ -137,11 +102,11 @@ function getOgImagePath_r75($relativePath)
 // OGP画像用の画像パスを生成する関数（getOgImagePath_honjo_azumabashi_3）
 function getOgImagePath_honjo_azumabashi_3($relativePath)
 {
-  $path_img = get_stylesheet_directory_uri() . '/reluxia/honjo-azumabashi-3/assets/img';
+  $path_img = get_stylesheet_directory_uri() . '/reluxia/r76/assets/img';
 
   // サーバーのドキュメントルートからの絶対パスを構築
   // WordPressの標準関数を使用してリモート環境でも確実に動作
-  $baseDir = get_stylesheet_directory() . '/reluxia/honjo-azumabashi-3/assets/img/';
+  $baseDir = get_stylesheet_directory() . '/reluxia/r76/assets/img/';
   $fullPath = $baseDir . ltrim($relativePath, '/');
 
   // 1. WebPのチェック（OGP画像ではwebpを優先）
@@ -166,7 +131,7 @@ function getOgImagePath_honjo_azumabashi_3($relativePath)
 // 空室情報へのリンクを取得する
 // ーーーーーーーーーーーーーーーーーー
 $availability_url = '';
-$current_post_title = "本城吾妻橋Ⅲ";  // 物件名を設定
+$current_post_title = "本所吾妻橋Ⅲ";  // 物件名を設定
 
 // assets カスタム投稿タイプから同じパーマリンク(r75)の投稿を検索
 $args = array(
@@ -181,8 +146,8 @@ if ($assets_query->have_posts()) {
     $assets_query->the_post();
     // パーマリンクを取得
     $permalink = get_permalink();
-    // r75 を含むパーマリンクかチェック
-    if (strpos($permalink, '/honjo-azumabashi-3/') !== false) {
+    // r76 を含むパーマリンクかチェック
+    if (strpos($permalink, '/r76/') !== false) {
       // ACFフィールドから availability_url を取得
       $temp_url = get_field('availability_url');
       // URLが有効な場合のみ設定
