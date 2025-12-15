@@ -3,6 +3,13 @@
 $title = 'DESIGN｜';
 $og_type = 'article';
 $og_url = 'design.php';
+
+// グローバルの画像パス共通関数にラップ
+function design_img($relative)
+{
+  return getImagePath_r75($relative);
+}
+
 include(dirname(__FILE__) . '/inc/head.php');
 ?>
 </head>
@@ -12,7 +19,7 @@ include(dirname(__FILE__) . '/inc/head.php');
 
   <section class="main com-main">
     <figure class="main_img m_op">
-      <img src="<?php echo getImagePath_honjo_azumabashi_3('design/design_fv'); ?>" alt="DESIGN" decoding="async">
+      <img src="<?php echo design_img('design/design_fv'); ?>" alt="DESIGN" decoding="async">
       <figcaption class="com-cap black">image photo</figcaption>
     </figure>
     <h1 class="com-main_txt m_op">DESIGN</h1>
@@ -20,16 +27,16 @@ include(dirname(__FILE__) . '/inc/head.php');
   <section class="facade">
     <div class="facade_content">
       <figure class="img_facade_style m_op">
-        <img src="<?php echo getImagePath_honjo_azumabashi_3('design/facade_style'); ?>" alt="外観完成予想CG" loading="lazy" decoding="async">
+        <img src="<?php echo design_img('design/facade_style'); ?>" alt="外観完成予想CG" loading="lazy" decoding="async">
       </figure>
       <figure class="img_facade m_op m_op_on">
-        <img src="<?php echo getImagePath_honjo_azumabashi_3('design/facade_building'); ?>" alt="外観完成予想CG" loading="lazy" decoding="async">
+        <img src="<?php echo design_img('design/facade_building'); ?>" alt="外観完成予想CG" loading="lazy" decoding="async">
         <figcaption class="com-cap">外観完成予想CG</figcaption>
       </figure>
       <div class="com-content t_center m_down m_down_on">
         <h2>
           <figure>
-            <img src="<?php echo getImagePath_honjo_azumabashi_3('design/facade_ttl'); ?>" alt="Elegant and Urban FACADE &amp; APPROACH" loading="lazy" decoding="async">
+            <img src="<?php echo design_img('design/facade_ttl'); ?>" alt="Elegant and Urban FACADE &amp; APPROACH" loading="lazy" decoding="async">
           </figure>
         </h2>
         <p class="com-ttl m_op m_op_on">
@@ -48,7 +55,7 @@ include(dirname(__FILE__) . '/inc/head.php');
     <div class="material m_op">
       <h2 class="com-ttl m_down">
         <figure>
-          <img src="<?php echo getImagePath_honjo_azumabashi_3('design/material_ttl'); ?>" alt="質感・表情にこだわったマテリアル" loading="lazy" decoding="async">
+          <img src="<?php echo getImagePath_r75('design/material_ttl'); ?>" alt="質感・表情にこだわったマテリアル" loading="lazy" decoding="async">
         </figure>
       </h2>
       <div class="t_center m_down">
@@ -61,13 +68,13 @@ include(dirname(__FILE__) . '/inc/head.php');
         </p>
       </div>
       <figure class="img_material m_op">
-        <img src="<?php echo getImagePath_honjo_azumabashi_3('design/material_item'); ?>" alt="エントランス完成予想CG" loading="lazy" decoding="async">
+        <img src="<?php echo design_img('design/material_item'); ?>" alt="エントランス完成予想CG" loading="lazy" decoding="async">
       </figure>
     </div>
     <div class="com-content t_center">
       <h2 class="com-ttl m_down">
         <figure>
-          <img src="<?php echo getImagePath_honjo_azumabashi_3('design/approach_individual_ttl'); ?>" alt="Individual AND ARTISTIC" loading="lazy" decoding="async">
+          <img src="<?php echo design_img('design/approach_individual_ttl'); ?>" alt="Individual AND ARTISTIC" loading="lazy" decoding="async">
         </figure>
       </h2>
       <p class="com-lead m_op m_op_d1">
@@ -81,7 +88,7 @@ include(dirname(__FILE__) . '/inc/head.php');
       </p>
     </div>
     <figure class="img_approach m_op">
-      <img src="<?php echo getImagePath_honjo_azumabashi_3('design/entrance_03'); ?>" alt="エントランス完成予想CG" loading="lazy" decoding="async">
+      <img src="<?php echo design_img('design/entrance_03'); ?>" alt="エントランス完成予想CG" loading="lazy" decoding="async">
       <figcaption class="com-cap">エントランスホール完成予想CG</figcaption>
     </figure>
   </section>

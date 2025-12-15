@@ -13,7 +13,7 @@ include(dirname(__FILE__) . '/inc/head.php');
 
   <section class="main com-main">
     <figure class="main_img m_op">
-      <img src="<?php echo getImagePath_honjo_azumabashi_3('accessmap/map_fv'); ?>" alt="現地案内図" decoding="async">
+      <img src="<?php echo getImagePath_r75('accessmap/map_fv'); ?>" alt="現地案内図" decoding="async">
       <figcaption class="com-cap black">image photo
       </figcaption>
     </figure>
@@ -24,7 +24,7 @@ include(dirname(__FILE__) . '/inc/head.php');
     <h2 class="accessmap_ttl m_down">現地案内図</h2>
     <div class="com-content accessmap_cont">
       <figure class="map m_op">
-        <img src="<?php echo getImagePath_honjo_azumabashi_3('accessmap/access_map'); ?>" alt="現地案内図" loading="lazy" decoding="async">
+        <img src="<?php echo getImagePath_r75('accessmap/access_map'); ?>" alt="現地案内図" loading="lazy" decoding="async">
       </figure>
 
       <ul class="accessmap_btn m_op m_op_d1">

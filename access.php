@@ -51,7 +51,7 @@ include(dirname(__FILE__) . '/inc/head.php');
 
     <section class="main com-main">
       <figure class="main_img m_op">
-        <img src="<?php echo getImagePath_honjo_azumabashi_3('access/access_fv'); ?>" alt="ACCESS" decoding="async">
+        <img src="<?php echo getImagePath_r75('access/access_fv'); ?>" alt="ACCESS" decoding="async">
         <figcaption class="com-cap black">image photo</figcaption>
       </figure>
       <h2 class="com-main_txt m_op">ACCESS</h2>
@@ -62,7 +62,7 @@ include(dirname(__FILE__) . '/inc/head.php');
         <div class="access_head_wrap">
           <h2 class="access_ttl m_down">
             <figure>
-              <img src="<?php echo getImagePath_honjo_azumabashi_3('access/access_ttl_cursive'); ?>" alt="SMOOTH ACCESS" loading="lazy" decoding="async">
+              <img src="<?php echo getImagePath_r75('access/access_ttl_cursive'); ?>" alt="SMOOTH ACCESS" loading="lazy" decoding="async">
             </figure>
           </h2>
           <p class="access_head_ttl m_down">
@@ -78,13 +78,13 @@ include(dirname(__FILE__) . '/inc/head.php');
       </div>
       <div class="access_content">
         <figure class="access_content_partition_pc m_op">
-          <img src="<?php echo getImagePath_honjo_azumabashi_3('access/access_content_partition'); ?>" alt="京成押上線「京成立石」駅からの路線図" loading="lazy" decoding="async">
+          <img src="<?php echo getImagePath_r75('access/access_content_partition'); ?>" alt="京成押上線「京成立石」駅からの路線図" loading="lazy" decoding="async">
         </figure>
         <div class="access_map_wrap">
           <div class="com-content w1000">
             <div class="map_img_wrap scroll-hint">
               <figure class="map_img js-scrollable m_op m_op_on">
-                <img src="<?php echo getImagePath_honjo_azumabashi_3('access/train_map'); ?>" alt="京成押上線「京成立石」駅からの路線図" loading="lazy" decoding="async">
+                <img src="<?php echo getImagePath_r75('access/train_map'); ?>" alt="京成押上線「京成立石」駅からの路線図" loading="lazy" decoding="async">
               </figure>
               <div class="scroll-hint-icon-wrap" data-target="scrollable-icon">
                 <span class="scroll-hint-icon scroll-hint-icon-white">
@@ -99,7 +99,7 @@ include(dirname(__FILE__) . '/inc/head.php');
             </div>
             <div class="train_access_text_wrap">
               <figure class="train_access_text_img m_op m_op_on">
-                <img src="<?php echo getImagePath_honjo_azumabashi_3('access/train_access_text'); ?>" alt="電車アクセス情報" loading="lazy" decoding="async">
+                <img src="<?php echo getImagePath_r75('access/train_access_text'); ?>" alt="電車アクセス情報" loading="lazy" decoding="async">
               </figure>
             </div>
             <div class="map_head_wrap m_down m_down_on">
@@ -111,8 +111,8 @@ include(dirname(__FILE__) . '/inc/head.php');
             <div class="map_txt_wrap">
               <figure class="map_txt_footer_img m_op m_op_on">
                 <picture>
-                  <source media="(max-width: 768px)" srcset="<?php echo getImagePath_honjo_azumabashi_3('access/map_txt_footer_img_sp'); ?>">
-                  <img src="<?php echo getImagePath_honjo_azumabashi_3('access/map_txt_footer_img'); ?>" alt="本所吾妻橋駅からの路線図" loading="lazy" decoding="async">
+                  <source media="(max-width: 768px)" srcset="<?php echo getImagePath_r75('access/map_txt_footer_img_sp'); ?>">
+                  <img src="<?php echo getImagePath_r75('access/map_txt_footer_img'); ?>" alt="本所吾妻橋駅からの路線図" loading="lazy" decoding="async">
                 </picture>
               </figure>
               <p class="com-note map_txt_footer m_op m_op_on">
@@ -125,7 +125,7 @@ include(dirname(__FILE__) . '/inc/head.php');
     </section>
 
     <figure class="access_content_partition_pc m_op m_op_on">
-      <img src="<?php echo getImagePath_honjo_azumabashi_3('access/access_content_partition4'); ?>" alt="京成押上線「京成立石」駅からの路線図" loading="lazy" decoding="async">
+      <img src="<?php echo getImagePath_r75('access/access_content_partition4'); ?>" alt="京成押上線「京成立石」駅からの路線図" loading="lazy" decoding="async">
     </figure>
 
     <section class="sim_wrap">
@@ -133,13 +133,13 @@ include(dirname(__FILE__) . '/inc/head.php');
         <div class="com-content sim">
           <h2 class="sim_ttl m_down m_down_on">
             <figure>
-              <img src="<?php echo getImagePath_honjo_azumabashi_3('access/sim_ttl'); ?>" alt="SIMULATION" loading="lazy" decoding="async">
+              <img src="<?php echo getImagePath_r75('access/sim_ttl'); ?>" alt="SIMULATION" loading="lazy" decoding="async">
             </figure>
           </h2>
           <figure class="sim_list m_op">
             <picture>
-              <source media="(max-width: 768px)" srcset="<?php echo getImagePath_honjo_azumabashi_3('access/simu_sp'); ?>">
-              <img src="<?php echo getImagePath_honjo_azumabashi_3('access/simu_pc'); ?>" alt="通勤・退勤シュミレーション表" loading="lazy" decoding="async">
+              <source media="(max-width: 768px)" srcset="<?php echo getImagePath_r75('access/simu_sp'); ?>">
+              <img src="<?php echo getImagePath_r75('access/simu_pc'); ?>" alt="通勤・退勤シュミレーション表" loading="lazy" decoding="async">
             </picture>
           </figure>
           <p class="com-note sim_note m_op m_op_d1">
@@ -147,7 +147,7 @@ include(dirname(__FILE__) . '/inc/head.php');
             ※各シミュレーションは出発時間の遅い経路を取り上げているため、TRAIN ACCESSとルートが異なるものがあります。
           </p>
           <figure class="sim_pc m_op m_op_d2 m_op_on">
-            <img src="<?php echo getImagePath_honjo_azumabashi_3('access/simu_pc'); ?>" alt="SIMULATION（平日）" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r75('access/simu_pc'); ?>" alt="SIMULATION（平日）" loading="lazy" decoding="async">
           </figure>
         </div>
       </div>
@@ -159,22 +159,22 @@ include(dirname(__FILE__) . '/inc/head.php');
           <figure class="taxi_img m_op m_op_on">
             <picture>
               <source media="(max-width: 767px)" srcset="<?php echo h($path_img); ?>/access/taxi_img.webp">
-              <img src="<?php echo getImagePath_honjo_azumabashi_3('access/taxi_img_pc'); ?>" alt="タクシー情報" loading="lazy" decoding="async">
+              <img src="<?php echo getImagePath_r75('access/taxi_img_pc'); ?>" alt="タクシー情報" loading="lazy" decoding="async">
             </picture>
           </figure>
         </div>
         <div class="m_down taxi m_down_on">
           <h2 class="taxi_info_ttl m_down m_down_on">
             <figure>
-              <img src="<?php echo getImagePath_honjo_azumabashi_3('access/taxi_info_ttl'); ?>" alt="TAXI INFORMATION" loading="lazy" decoding="async">
+              <img src="<?php echo getImagePath_r75('access/taxi_info_ttl'); ?>" alt="TAXI INFORMATION" loading="lazy" decoding="async">
             </figure>
           </h2>
           <div class="taxi_content_wrap">
             <div class="taxi_content">
               <figure class="taxi_info_img m_op m_op_on">
                 <picture>
-                  <source media="(max-width: 767px)" srcset="<?php echo getImagePath_honjo_azumabashi_3('access/taxi_content_sp'); ?>">
-                  <img src="<?php echo getImagePath_honjo_azumabashi_3('access/taxi_content_pc'); ?>" alt="タクシー情報" loading="lazy" decoding="async">
+                  <source media="(max-width: 767px)" srcset="<?php echo getImagePath_r75('access/taxi_content_sp'); ?>">
+                  <img src="<?php echo getImagePath_r75('access/taxi_content_pc'); ?>" alt="タクシー情報" loading="lazy" decoding="async">
                 </picture>
               </figure>
             </div>

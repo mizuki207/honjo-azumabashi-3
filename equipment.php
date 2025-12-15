@@ -11,7 +11,7 @@ include(dirname(__FILE__) . '/inc/head.php');
   <?php include(dirname(__FILE__) . '/inc/header.php'); ?>
   <section class="main com-main">
     <figure class="main_img m_op">
-      <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/equipment_fv'); ?>" alt="EQUIPMENT" decoding="async">
+      <img src="<?php echo getImagePath_r75('equipment/equipment_fv'); ?>" alt="EQUIPMENT" decoding="async">
       <figcaption class="com-cap c000">image photo</figcaption>
     </figure>
     <h1 class="com-main_txt m_op">EQUIPMENT</h1>
@@ -26,21 +26,21 @@ include(dirname(__FILE__) . '/inc/head.php');
 			<div class="equip_list">
 				<ul class="top">
 					<li class="m_op m_op_d1">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/kitchen_01'); ?>" alt="キッチン" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/1r/kitchen_01'); ?>" alt="キッチン" loading="lazy" decoding="async" /></figure>
 					</li>
 					<li class="tbox m_op m_op_d2">
 						<div>
-							<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/kitchen_02'); ?>" alt="2口ガスコンロ" loading="lazy" decoding="async" /></figure>
+							<figure><img src="<?php echo getImagePath_r75('equipment/1r/kitchen_02'); ?>" alt="2口ガスコンロ" loading="lazy" decoding="async" /></figure>
 							<p class="name">2口ガスコンロ</p>
 							<p class="txt">2品同時に調理のできる2口のガスコンロをご用意しました。</p>
 						</div>
 						<div>
-							<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/kitchen_03'); ?>" alt="レンジフード" loading="lazy" decoding="async" /></figure>
+							<figure><img src="<?php echo getImagePath_r75('equipment/1r/kitchen_03'); ?>" alt="レンジフード" loading="lazy" decoding="async" /></figure>
 							<p class="name">レンジフード</p>
 							<p class="txt font_ls0">コンロ上部に設置したレンジフードは油汚れをはじくフィルター付なので、お手入れが簡単です。</p>
 						</div>
 						<div class="_pc">
-							<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/kitchen_04'); ?>" alt="シンク" loading="lazy" decoding="async" /></figure>
+							<figure><img src="<?php echo getImagePath_r75('equipment/1r/kitchen_04'); ?>" alt="シンク" loading="lazy" decoding="async" /></figure>
 							<p class="name">シンク</p>
 							<p class="txt">清潔を長く保てるステンレス製シンクを設置しました。</p>
 						</div>
@@ -48,22 +48,22 @@ include(dirname(__FILE__) . '/inc/head.php');
 				</ul>
 				<ul class="bottom">
 					<li class="_sp m_op m_op_d1">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/kitchen_04'); ?>" alt="シンク" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/1r/kitchen_04'); ?>" alt="シンク" loading="lazy" decoding="async" /></figure>
 						<p class="name">シンク</p>
 						<p class="txt">清潔を長く保てるステンレス製シンクを設置しました。</p>
 					</li>
 					<li class="m_op m_op_d2">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/kitchen_05'); ?>" alt="浄水器一体型水栓" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/1r/kitchen_05'); ?>" alt="浄水器一体型水栓" loading="lazy" decoding="async" /></figure>
 						<p class="name">浄水器一体型水栓</p>
 						<p class="txt font_ls0">いつでもきれいな水を使える、浄水器一体型の水栓を採用しました。</p>
 					</li>
 					<li class="m_op m_op_d3">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/kitchen_06'); ?>" alt="人造大理石カウンター" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/1r/kitchen_06'); ?>" alt="人造大理石カウンター" loading="lazy" decoding="async" /></figure>
 						<p class="name font_ls0">人造大理石カウンター</p>
 						<p class="txt">美しくなめらかな質感で品位を高めながら、耐久性・清掃性にも優れた人造大理石製のカウンターです。</p>
 					</li>
 					<li class="m_op m_op_d4">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/kitchen_07'); ?>" alt="耐震ラッチ" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/1r/kitchen_07'); ?>" alt="耐震ラッチ" loading="lazy" decoding="async" /></figure>
 						<p class="name">耐震ラッチ</p>
 						<p class="txt font_ls0">地震などの揺れによる棚からの滑り落ちを防ぐ、耐震ラッチを設置しています。※Aタイプを除く</p>
 					</li>
@@ -76,21 +76,21 @@ include(dirname(__FILE__) . '/inc/head.php');
 			<div class="equip_list">
 				<ul class="top">
 					<li class="m_op m_op_d1">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/bath_01'); ?>" alt="バスルーム" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/1r/bath_01'); ?>" alt="バスルーム" loading="lazy" decoding="async" /></figure>
 					</li>
 					<li class="tbox m_op m_op_d2">
 						<div>
-							<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/bath_02'); ?>" alt="サーモスタット式混合水栓" loading="lazy" decoding="async" /></figure>
+							<figure><img src="<?php echo getImagePath_r75('equipment/1r/bath_02'); ?>" alt="サーモスタット式混合水栓" loading="lazy" decoding="async" /></figure>
 							<p class="name">サーモスタット式<br class="_sp">混合水栓</p>
 							<p class="txt font_ls0">レバーひとつで手軽に温度調整可能なサーモスタット機能付きを採用しました。</p>
 						</div>
 						<div>
-							<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/bath_03'); ?>" alt="浴室換気乾燥暖房機" loading="lazy" decoding="async" /></figure>
+							<figure><img src="<?php echo getImagePath_r75('equipment/1r/bath_03'); ?>" alt="浴室換気乾燥暖房機" loading="lazy" decoding="async" /></figure>
 							<p class="name">浴室換気乾燥暖房機</p>
 							<p class="txt">換気機能や暖房、涼風機能はもちろん、浴室をドライルームとして使える乾燥機能も搭載しました。</p>
 						</div>
 						<div class="_pc">
-							<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/bath_04'); ?>" alt="チェッカークリンフロア" loading="lazy" decoding="async" /></figure>
+							<figure><img src="<?php echo getImagePath_r75('equipment/1r/bath_04'); ?>" alt="チェッカークリンフロア" loading="lazy" decoding="async" /></figure>
 							<p class="name">チェッカークリンフロア</p>
 							<p class="txt font_ls1">溝が少ないので汚れにくく、乾きやすいチェッカークリンフロアを採用しました。</p>
 						</div>
@@ -99,22 +99,22 @@ include(dirname(__FILE__) . '/inc/head.php');
 
 				<ul class="bottom">
 					<li class="_sp m_op m_op_d1">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/bath_04'); ?>" alt="チェッカークリンフロア" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/1r/bath_04'); ?>" alt="チェッカークリンフロア" loading="lazy" decoding="async" /></figure>
 						<p class="name">チェッカークリンフロア</p>
 						<p class="txt font_ls1">溝が少ないので汚れにくく、乾きやすいチェッカークリンフロアを採用しました。</p>
 					</li>
 					<li class="m_op m_op_d2">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/bath_05'); ?>" alt="ランドリーパイプ" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/1r/bath_05'); ?>" alt="ランドリーパイプ" loading="lazy" decoding="async" /></figure>
 						<p class="name">ランドリーパイプ</p>
 						<p class="txt">バスタオルや洗濯物を浴室に干す際に重宝する、ランドリーパイプを設置しました。</p>
 					</li>
 					<li class="m_op m_op_d3">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/bath_06'); ?>" alt="スイッチ付シャワーヘッド" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/1r/bath_06'); ?>" alt="スイッチ付シャワーヘッド" loading="lazy" decoding="async" /></figure>
 						<p class="name">スイッチ付シャワーヘッド</p>
 						<p class="txt">手元のスイッチで一時止水でき、節水効果も高まるシャワーヘッドを採用しました。</p>
 					</li>
 					<li class="m_op m_op_d4">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/bath_07'); ?>" alt="LED照明" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/1r/bath_07'); ?>" alt="LED照明" loading="lazy" decoding="async" /></figure>
 						<p class="name">LED照明</p>
 						<p class="txt font_ls0">浴室の照明には、明るくて長持ちするLED照明を採用しました。</p>
 					</li>
@@ -127,28 +127,28 @@ include(dirname(__FILE__) . '/inc/head.php');
 			<div class="equip_list">
 				<ul class="sani">
 					<li class="w47 m_op m_op_d1">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/sani_01'); ?>" alt="サニタリー" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/1r/sani_01'); ?>" alt="サニタリー" loading="lazy" decoding="async" /></figure>
 					</li>
 
 					<li class="w47 sp_w47 toilet m_op m_op_d2">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/sani_02'); ?>" alt="温水洗浄機能付暖房便座" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/1r/sani_02'); ?>" alt="温水洗浄機能付暖房便座" loading="lazy" decoding="async" /></figure>
 						<p class="name">温水洗浄機能付<br class="_sp">暖房便座</p>
 						<p class="txt">衛生的に使える温水洗浄機能付暖房便座を採用しました。</p>
 					</li>
 					<li class="w29 sp_w47 m_op m_op_d4">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/sani_04'); ?>" alt="シングルレバー混合水栓" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/1r/sani_04'); ?>" alt="シングルレバー混合水栓" loading="lazy" decoding="async" /></figure>
 						<p class="name">シングルレバー<br class="_sp">混合水栓</p>
 						<p class="txt font_ls0">上下左右に動かすだけで、水量や温度の調節ができます。</p>
 					</li>
 					<li class="w29 sp_w47 m_op m_op_d3">
 						<figure>
-							<img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/sani_03'); ?>" alt="洗面ボウル" loading="lazy" decoding="async" />
+							<img src="<?php echo getImagePath_r75('equipment/1r/sani_03'); ?>" alt="洗面ボウル" loading="lazy" decoding="async" />
 						</figure>
 						<p class="name">洗面ボウル</p>
 						<p class="txt font_ls0">広くて使いやすいボウル一体タイプの洗面ボウルを採用しました。</p>
 					</li>
 					<li class="w29 sp_w47 m_op m_op_d5">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/1r/sani_05'); ?>" alt="吊戸棚" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/1r/sani_05'); ?>" alt="吊戸棚" loading="lazy" decoding="async" /></figure>
 						<p class="name font_ls0">吊戸棚</p>
 						<p class="txt font_ls0">上部に収納スペースとして固定棚を設置しました。</p>
 					</li>
@@ -168,21 +168,21 @@ include(dirname(__FILE__) . '/inc/head.php');
 			<div class="equip_list">
 				<ul class="top">
 					<li class="m_op m_op_d1">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_kitchen_01'); ?>" alt="キッチン" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_kitchen_01'); ?>" alt="キッチン" loading="lazy" decoding="async" /></figure>
 					</li>
 					<li class="tbox m_op m_op_d2">
 						<div>
-							<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_kitchen_02'); ?>" alt="グリル付3口ガスコンロ" loading="lazy" decoding="async" /></figure>
+							<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_kitchen_02'); ?>" alt="グリル付3口ガスコンロ" loading="lazy" decoding="async" /></figure>
 							<p class="name">グリル付3口ガスコンロ</p>
 							<p class="txt">3品同時に調理のできる3口ガスコンロ。魚を焼くのに便利な無水両面焼グリル付きです。</p>
 						</div>
 						<div>
-							<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_kitchen_03'); ?>" alt="レンジフード" loading="lazy" decoding="async" /></figure>
+							<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_kitchen_03'); ?>" alt="レンジフード" loading="lazy" decoding="async" /></figure>
 							<p class="name">レンジフード</p>
 							<p class="txt">コンロ上部に設置したレンジフードは油汚れをはじくフィルター付なので、お手入れが簡単です。</p>
 						</div>
 						<div class="_pc">
-							<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_kitchen_04'); ?>" alt="シンク" loading="lazy" decoding="async" /></figure>
+							<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_kitchen_04'); ?>" alt="シンク" loading="lazy" decoding="async" /></figure>
 							<p class="name">シンク</p>
 							<p class="txt">清潔を長く保てるステンレス製シンクを設置しました。</p>
 						</div>
@@ -190,22 +190,22 @@ include(dirname(__FILE__) . '/inc/head.php');
 				</ul>
 				<ul class="bottom">
 					<li class="_sp m_op m_op_d1">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_kitchen_04'); ?>" alt="シンク" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_kitchen_04'); ?>" alt="シンク" loading="lazy" decoding="async" /></figure>
 						<p class="name">シンク</p>
 						<p class="txt">清潔を長く保てるステンレス製シンクを設置しました。</p>
 					</li>
 					<li class="m_op m_op_d2">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_kitchen_05'); ?>" alt="浄水器一体型水栓" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_kitchen_05'); ?>" alt="浄水器一体型水栓" loading="lazy" decoding="async" /></figure>
 						<p class="name">浄水器一体型水栓</p>
 						<p class="txt">いつでもきれいな水を使える、浄水器一体型の水栓を採用しました。</p>
 					</li>
 					<li class="m_op m_op_d3">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_kitchen_06'); ?>" alt="人造大理石カウンター" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_kitchen_06'); ?>" alt="人造大理石カウンター" loading="lazy" decoding="async" /></figure>
 						<p class="name">人造大理石カウンター</p>
 						<p class="txt">美しくなめらかな質感で品位を高めながら、耐久性・清掃性にも優れた人造大理石製のカウンターです。</p>
 					</li>
 					<li class="m_op m_op_d4">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_kitchen_07'); ?>" alt="耐震ラッチ" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_kitchen_07'); ?>" alt="耐震ラッチ" loading="lazy" decoding="async" /></figure>
 						<p class="name">耐震ラッチ</p>
 						<p class="txt">地震などの揺れによる棚からの滑り落ちを防ぐ、耐震ラッチを設置しています。</p>
 					</li>
@@ -218,21 +218,21 @@ include(dirname(__FILE__) . '/inc/head.php');
 			<div class="equip_list">
 				<ul class="top">
 					<li class="m_op m_op_d1">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_bath_01'); ?>" alt="バスルーム" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_bath_01'); ?>" alt="バスルーム" loading="lazy" decoding="async" /></figure>
 					</li>
 					<li class="tbox m_op m_op_d2">
 						<div>
-							<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_bath_02'); ?>" alt="サーモスタット式混合水栓" loading="lazy" decoding="async" /></figure>
+							<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_bath_02'); ?>" alt="サーモスタット式混合水栓" loading="lazy" decoding="async" /></figure>
 							<p class="name">サーモスタット式<br class="_sp">混合水栓</p>
 							<p class="txt">レバーひとつで手軽に温度調整可能なサーモスタット機能付きを採用しました。</p>
 						</div>
 						<div>
-							<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_bath_03'); ?>" alt="浴室換気乾燥暖房機" loading="lazy" decoding="async" /></figure>
+							<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_bath_03'); ?>" alt="浴室換気乾燥暖房機" loading="lazy" decoding="async" /></figure>
 							<p class="name">浴室換気乾燥暖房機</p>
 							<p class="txt">換気機能や暖房、涼風機能はもちろん、浴室をドライルームとして使える乾燥機能も搭載しました。</p>
 						</div>
 						<div class="_pc">
-							<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_bath_04'); ?>" alt="ドライクリンフロア" loading="lazy" decoding="async" /></figure>
+							<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_bath_04'); ?>" alt="ドライクリンフロア" loading="lazy" decoding="async" /></figure>
 							<p class="name">ドライクリンフロア</p>
 							<p class="txt">排水性能を高めたパターン床。乾燥時間が短縮されることで、汚れのもととなる水たまりができにくくなります。</p>
 						</div>
@@ -241,22 +241,22 @@ include(dirname(__FILE__) . '/inc/head.php');
 
 				<ul class="bottom">
 					<li class="_sp m_op m_op_d1">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_bath_04'); ?>" alt="ドライクリンフロア" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_bath_04'); ?>" alt="ドライクリンフロア" loading="lazy" decoding="async" /></figure>
 						<p class="name">ドライクリン<br class="_sp">フロア</p>
 						<p class="txt">排水性能を高めたパターン床。乾燥時間が短縮されることで、汚れのもととなる水たまりができにくくなります。</p>
 					</li>
 					<li class="m_op m_op_d2">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_bath_05'); ?>" alt="ランドリーパイプ" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_bath_05'); ?>" alt="ランドリーパイプ" loading="lazy" decoding="async" /></figure>
 						<p class="name">ランドリーパイプ</p>
 						<p class="txt">バスタオルや洗濯物を浴室に干す際に重宝する、ランドリーパイプを設置しました。</p>
 					</li>
 					<li class="m_op m_op_d3">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_bath_06'); ?>" alt="スイッチ付きシャワーヘッド" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_bath_06'); ?>" alt="スイッチ付きシャワーヘッド" loading="lazy" decoding="async" /></figure>
 						<p class="name">スイッチ付きシャワーヘッド</p>
 						<p class="txt">手元のスイッチで一時止水でき、節水効果も高まるシャワーヘッドを採用しました。</p>
 					</li>
 					<li class="m_op m_op_d4">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_bath_07'); ?>" alt="LED照明" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_bath_07'); ?>" alt="LED照明" loading="lazy" decoding="async" /></figure>
 						<p class="name">LED照明</p>
 						<p class="txt font_ls0">浴室の照明には見た目もスッキリで明るいLED照明を採用しました。</p>
 					</li>
@@ -269,28 +269,28 @@ include(dirname(__FILE__) . '/inc/head.php');
 			<div class="equip_list">
 				<ul class="sani">
 					<li class="w47 m_op m_op_d1">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_sani_01'); ?>" alt="サニタリー" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_sani_01'); ?>" alt="サニタリー" loading="lazy" decoding="async" /></figure>
 					</li>
 
 					<li class="w47 sp_w47 toilet m_op m_op_d2">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_sani_02'); ?>" alt="温水洗浄機能付暖房便座" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_sani_02'); ?>" alt="温水洗浄機能付暖房便座" loading="lazy" decoding="async" /></figure>
 						<p class="name">温水洗浄機能付<br class="_sp">暖房便座</p>
 						<p class="txt">衛生的に使える温水洗浄機能付暖房便座を採用しました。</p>
 					</li>
 					<li class="w29 sp_w47 m_op m_op_d4">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_sani_04'); ?>" alt="シングルレバー混合水栓" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_sani_04'); ?>" alt="シングルレバー混合水栓" loading="lazy" decoding="async" /></figure>
 						<p class="name">シングルレバー<br class="_sp">混合水栓</p>
 						<p class="txt font_ls0">上下左右に動かすだけで、水量や温度の調節ができます。</p>
 					</li>
 					<li class="w34 sp_w47 ldk_sani_03 m_op m_op_d3">
 						<figure>
-							<img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_sani_03'); ?>" alt="洗面ボウル" loading="lazy" decoding="async" />
+							<img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_sani_03'); ?>" alt="洗面ボウル" loading="lazy" decoding="async" />
 						</figure>
 						<p class="name">洗面ボウル</p>
 						<p class="txt">モダンな印象を与えるオンボードタイプの洗面ボウル。お手入れのしやすさも魅力です。</p>
 					</li>
 					<li class="w31 sp_w47 m_op m_op_d5">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/2ldk/ldk_sani_05'); ?>" alt="吊戸棚" loading="lazy" decoding="async" /></figure>
+						<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_sani_05'); ?>" alt="吊戸棚" loading="lazy" decoding="async" /></figure>
 						<p class="name font_ls0">吊戸棚</p>
 						<p class="txt font_ls0">上部に収納スペースとして固定棚を設置しました。</p>
 					</li>
@@ -303,7 +303,7 @@ include(dirname(__FILE__) . '/inc/head.php');
 		<div class="com-content w1000">
 			<div class="zeheco">
 				<figure class="zeheco_lead m_op">
-					<img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/zeh/zeh_lead'); ?>" alt="ZEH-M Oriented" loading="lazy" decoding="async">
+					<img src="<?php echo getImagePath_r75('equipment/zeh/zeh_lead'); ?>" alt="ZEH-M Oriented" loading="lazy" decoding="async">
 				</figure>
 				<p class="zeheco_ttl m_op m_op_d1">
 					認定マンション
@@ -322,10 +322,10 @@ include(dirname(__FILE__) . '/inc/head.php');
 				</div>
 				<div class="zeheco_energy">
 					<figure class="m_op m_op_d1">
-						<img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/zeh/zeh_1'); ?>" alt="ZEHエネルギー1" loading="lazy" decoding="async">
+						<img src="<?php echo getImagePath_r75('equipment/zeh/zeh_1'); ?>" alt="ZEHエネルギー1" loading="lazy" decoding="async">
 					</figure>
 					<figure class="m_op m_op_d2">
-						<img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/zeh/zeh_2'); ?>" alt="ZEHエネルギー2" loading="lazy" decoding="async">
+						<img src="<?php echo getImagePath_r75('equipment/zeh/zeh_2'); ?>" alt="ZEHエネルギー2" loading="lazy" decoding="async">
 					</figure>
 				</div>
 				<ul class="zeheco_merit">
@@ -363,7 +363,7 @@ include(dirname(__FILE__) . '/inc/head.php');
 
 	<section class="zehplan_wrap">
 		<figure class="decor">
-			<img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/zeh/zeh_decor'); ?>" alt="" loading="lazy" decoding="async">
+			<img src="<?php echo getImagePath_r75('equipment/zeh/zeh_decor'); ?>" alt="" loading="lazy" decoding="async">
 		</figure>
 		<div class="zehplan com-content w1000">
 			<div class="zehplan_txtBox">
@@ -377,7 +377,7 @@ include(dirname(__FILE__) . '/inc/head.php');
 			</div>
 			<div class="zehplan_flexBox">
 				<figure class="imgBox">
-					<img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/zeh/zeh_2050'); ?>" alt="2050年カーボンニュートラル" loading="lazy" decoding="async">
+					<img src="<?php echo getImagePath_r75('equipment/zeh/zeh_2050'); ?>" alt="2050年カーボンニュートラル" loading="lazy" decoding="async">
 				</figure>
 				<div class="txtBox">
 					<div class="ttl_wrap">
@@ -394,11 +394,11 @@ include(dirname(__FILE__) . '/inc/head.php');
 	<section class="zehbels_wrap">
 		<div class=" zehbels">
 			<figure class="box1">
-				<img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/zeh/zeh_bels_1'); ?>" alt="ZEHベルス1" loading="lazy" decoding="async">
+				<img src="<?php echo getImagePath_r75('equipment/zeh/zeh_bels_1'); ?>" alt="ZEHベルス1" loading="lazy" decoding="async">
 			</figure>
 			<div class="box2">
 				<figure>
-					<img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/zeh/zeh_bels_2'); ?>" alt="ZEHベルス2" loading="lazy" decoding="async">
+					<img src="<?php echo getImagePath_r75('equipment/zeh/zeh_bels_2'); ?>" alt="ZEHベルス2" loading="lazy" decoding="async">
 				</figure>
 			</div>
 		</div>
@@ -414,7 +414,7 @@ include(dirname(__FILE__) . '/inc/head.php');
 			<ul class="ecoequip_list">
 				<li class="ecoequip_item m_op m_op_d1">
 					<figure>
-						<img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/zeh/ecoequip_1'); ?>" alt="LOW-Eガラス" loading="lazy" decoding="async">
+						<img src="<?php echo getImagePath_r75('equipment/zeh/ecoequip_1'); ?>" alt="LOW-Eガラス" loading="lazy" decoding="async">
 					</figure>
 					<p class="desc">
 						LOW-Eガラス
@@ -422,7 +422,7 @@ include(dirname(__FILE__) . '/inc/head.php');
 				</li>
 				<li class="ecoequip_item m_op m_op_d2">
 					<figure>
-						<img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/zeh/ecoequip_2'); ?>" alt="外壁面断熱材" loading="lazy" decoding="async">
+						<img src="<?php echo getImagePath_r75('equipment/zeh/ecoequip_2'); ?>" alt="外壁面断熱材" loading="lazy" decoding="async">
 						<figcaption class="com-cap c000">Image</figcaption>
 					</figure>
 					<p class="desc">
@@ -431,7 +431,7 @@ include(dirname(__FILE__) . '/inc/head.php');
 				</li>
 				<li class="ecoequip_item m_op m_op_d3">
 					<figure>
-						<img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/zeh/ecoequip_3'); ?>" alt="手元ストップ機能付水栓" loading="lazy" decoding="async">
+						<img src="<?php echo getImagePath_r75('equipment/zeh/ecoequip_3'); ?>" alt="手元ストップ機能付水栓" loading="lazy" decoding="async">
 					</figure>
 					<p class="desc">
 						手元ストップ機能付水栓
@@ -459,7 +459,7 @@ include(dirname(__FILE__) . '/inc/head.php');
           <div class="copy-area">
             <div class="copy-box m_op">
               <figure class="img">
-                <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/freeid'); ?>" alt="FreeiD 顔認証プラットフォーム" loading="lazy" decoding="async">
+                <img src="<?php echo getImagePath_r75('equipment/freeid'); ?>" alt="FreeiD 顔認証プラットフォーム" loading="lazy" decoding="async">
               </figure>
               <p class="lead">
                 便利さと高いセキュリティを追求した<br class="_sp">
@@ -469,13 +469,13 @@ include(dirname(__FILE__) . '/inc/head.php');
           </div>
           <div class="point-area">
             <div class="point-box m_op m_op_d1">
-              <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/point_01'); ?>" alt="顔認証のポイント1" loading="lazy" decoding="async">
+              <img src="<?php echo getImagePath_r75('equipment/point_01'); ?>" alt="顔認証のポイント1" loading="lazy" decoding="async">
             </div>
             <div class="point-box m_op m_op_d2">
-              <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/point_02'); ?>" alt="顔認証のポイント2" loading="lazy" decoding="async">
+              <img src="<?php echo getImagePath_r75('equipment/point_02'); ?>" alt="顔認証のポイント2" loading="lazy" decoding="async">
             </div>
             <div class="point-box m_op m_op_d3">
-              <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/point_03'); ?>" alt="顔認証のポイント3" loading="lazy" decoding="async">
+              <img src="<?php echo getImagePath_r75('equipment/point_03'); ?>" alt="顔認証のポイント3" loading="lazy" decoding="async">
             </div>
           </div>
         </div>
@@ -491,10 +491,10 @@ include(dirname(__FILE__) . '/inc/head.php');
             <p class="desc">顔画像データから、人物の特徴（目・鼻・口の位置関係等）を抽出後、それを数値化したデータを保持しておき､解錠時に特徴量を比較検証します。
             </p>
             <figure>
-              <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/secu_img01'); ?>" alt="顔認証システムの仕組み1" loading="lazy" decoding="async">
+              <img src="<?php echo getImagePath_r75('equipment/secu_img01'); ?>" alt="顔認証システムの仕組み1" loading="lazy" decoding="async">
             </figure>
             <figure>
-              <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/secu_img02'); ?>" alt="顔認証システムの仕組み2" loading="lazy" decoding="async">
+              <img src="<?php echo getImagePath_r75('equipment/secu_img02'); ?>" alt="顔認証システムの仕組み2" loading="lazy" decoding="async">
             </figure>
           </div>
         </div>
@@ -507,10 +507,10 @@ include(dirname(__FILE__) . '/inc/head.php');
             </p>
 
             <figure>
-              <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/secu_img03_top'); ?>" alt="顔認証デバイスの使用方法" loading="lazy" decoding="async">
+              <img src="<?php echo getImagePath_r75('equipment/secu_img03_top'); ?>" alt="顔認証デバイスの使用方法" loading="lazy" decoding="async">
             </figure>
             <figure>
-              <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/secu_img03_bottom'); ?>" alt="顔認証デバイスの使用方法" loading="lazy" decoding="async">
+              <img src="<?php echo getImagePath_r75('equipment/secu_img03_bottom'); ?>" alt="顔認証デバイスの使用方法" loading="lazy" decoding="async">
             </figure>
 
           </div>
@@ -529,7 +529,7 @@ include(dirname(__FILE__) . '/inc/head.php');
             </p>
           </div>
           <figure class="img_box m_right">
-            <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/secu_img04'); ?>" alt="One Time 鍵貸し機能" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r75('equipment/secu_img04'); ?>" alt="One Time 鍵貸し機能" loading="lazy" decoding="async">
           </figure>
         </div>
       </div>
@@ -559,22 +559,22 @@ include(dirname(__FILE__) . '/inc/head.php');
                   顔認証で利用可能に！
                 </p>
                 <figure class="">
-                  <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/freeiD_01'); ?>" alt="FreeiDアプリでの顔認証登録" loading="lazy" decoding="async">
+                  <img src="<?php echo getImagePath_r75('equipment/freeiD_01'); ?>" alt="FreeiDアプリでの顔認証登録" loading="lazy" decoding="async">
                 </figure>
               </div>
             </div>
             <div class="arrowBox m_op m_op_d1">
               <figure>
                 <picture>
-                  <source media="(max-width: 768px)" srcset="<?php echo getImagePath_honjo_azumabashi_3('equipment/freeiD_arrow_down'); ?>">
-                  <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/freeiD_arrow'); ?>" alt="" loading="lazy" decoding="async">
+                  <source media="(max-width: 768px)" srcset="<?php echo getImagePath_r75('equipment/freeiD_arrow_down'); ?>">
+                  <img src="<?php echo getImagePath_r75('equipment/freeiD_arrow'); ?>" alt="" loading="lazy" decoding="async">
                 </picture>
               </figure>
                   <p>生活のあらゆるシーンで利用可能</p>
             </div>
             <div class="rBox">
               <figure class="m_right">
-                <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/freeiD_02'); ?>" alt="FreeiDの利用シーン" loading="lazy" decoding="async">
+                <img src="<?php echo getImagePath_r75('equipment/freeiD_02'); ?>" alt="FreeiDの利用シーン" loading="lazy" decoding="async">
               </figure>
             </div>
           </div>
@@ -592,8 +592,8 @@ include(dirname(__FILE__) . '/inc/head.php');
               <div class="services_box hor m_op m_op_d1">
                 <figure class="services_img">
                   <picture>
-                    <source media="(max-width: 768px)" srcset="<?php echo getImagePath_honjo_azumabashi_3('equipment/freeiD_03_sp'); ?>">
-                    <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/freeiD_03'); ?>" alt="RED° TOKYO TOWER" loading="lazy" decoding="async">
+                    <source media="(max-width: 768px)" srcset="<?php echo getImagePath_r75('equipment/freeiD_03_sp'); ?>">
+                    <img src="<?php echo getImagePath_r75('equipment/freeiD_03'); ?>" alt="RED° TOKYO TOWER" loading="lazy" decoding="async">
                   </picture>
                 </figure>
                 <div class="services_txt">
@@ -612,8 +612,8 @@ include(dirname(__FILE__) . '/inc/head.php');
               <div class="services_box hor m_op m_op_d2">
                 <figure class="services_img">
                   <picture>
-                    <source media="(max-width: 768px)" srcset="<?php echo getImagePath_honjo_azumabashi_3('equipment/freeiD_04_sp'); ?>">
-                    <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/freeiD_04'); ?>" alt="セブンハンドレッドクラブ" loading="lazy" decoding="async">
+                    <source media="(max-width: 768px)" srcset="<?php echo getImagePath_r75('equipment/freeiD_04_sp'); ?>">
+                    <img src="<?php echo getImagePath_r75('equipment/freeiD_04'); ?>" alt="セブンハンドレッドクラブ" loading="lazy" decoding="async">
                   </picture>
                 </figure>
                 <div class="services_txt">
@@ -636,10 +636,10 @@ include(dirname(__FILE__) . '/inc/head.php');
               <div class="services_box ver m_op m_op_d2">
                 <div class="services_img">
                   <figure class="">
-                    <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/freeiD_05'); ?>" alt="顔認証決済サービス1" loading="lazy" decoding="async">
+                    <img src="<?php echo getImagePath_r75('equipment/freeiD_05'); ?>" alt="顔認証決済サービス1" loading="lazy" decoding="async">
                   </figure>
                   <figure class="">
-                    <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/freeiD_06'); ?>" alt="顔認証決済サービス2" loading="lazy" decoding="async">
+                    <img src="<?php echo getImagePath_r75('equipment/freeiD_06'); ?>" alt="顔認証決済サービス2" loading="lazy" decoding="async">
                   </figure>
                 </div>
                 <div class="services_txt">
@@ -663,10 +663,10 @@ include(dirname(__FILE__) . '/inc/head.php');
               <div class="services_box ver m_op m_op_d3">
                 <div class="services_img">
                   <figure class="">
-                    <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/freeiD_07'); ?>" alt="マイナンバーカード連携サービス1" loading="lazy" decoding="async">
+                    <img src="<?php echo getImagePath_r75('equipment/freeiD_07'); ?>" alt="マイナンバーカード連携サービス1" loading="lazy" decoding="async">
                   </figure>
                   <figure class="">
-                    <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/freeiD_08'); ?>" alt="マイナンバーカード連携サービス2" loading="lazy" decoding="async">
+                    <img src="<?php echo getImagePath_r75('equipment/freeiD_08'); ?>" alt="マイナンバーカード連携サービス2" loading="lazy" decoding="async">
                   </figure>
                 </div>
                 <div class="services_txt">
@@ -702,12 +702,12 @@ include(dirname(__FILE__) . '/inc/head.php');
             <p class="secu_t1">ALSOKによる24時間体制の管理システム</p>
             <div class="tbox">
               <figure>
-                <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/alsok_mark'); ?>" alt="ALSOKマーク" loading="lazy" decoding="async">
+                <img src="<?php echo getImagePath_r75('equipment/alsok_mark'); ?>" alt="ALSOKマーク" loading="lazy" decoding="async">
               </figure>
               <p class="secu_t2">設備に異常があった場合は管理室に通報され、管理室から警備会社に直結。24時間暮らしを守る体制が整っています。</p>
             </div>
 
-            <figure class="alsok_map"><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/secu05'); ?>" alt="ALSOKセキュリティシステム配置図" loading="lazy" decoding="async">
+            <figure class="alsok_map"><img src="<?php echo getImagePath_r75('equipment/secu05'); ?>" alt="ALSOKセキュリティシステム配置図" loading="lazy" decoding="async">
             </figure>
 
           </li>
@@ -718,10 +718,10 @@ include(dirname(__FILE__) . '/inc/head.php');
 
             <div class="tbox_2">
               <div class="img_box">
-                <div class="img"><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/secu02'); ?>" alt="防犯カメラ" loading="lazy" decoding="async"></div>
+                <div class="img"><img src="<?php echo getImagePath_r75('equipment/secu02'); ?>" alt="防犯カメラ" loading="lazy" decoding="async"></div>
                 <p class="secu_t2">風除室や駐輪場、エレベーターなどに防犯カメラを設置。不審者の侵入防止やエレベーターの安全性向上に効果を発揮します。</p>
               </div>
-              <figure class="alsok_map"><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/secu03'); ?>" alt="防犯カメラ配置図" loading="lazy" decoding="async">
+              <figure class="alsok_map"><img src="<?php echo getImagePath_r75('equipment/secu03'); ?>" alt="防犯カメラ配置図" loading="lazy" decoding="async">
                 <figcaption class=""></figcaption>
               </figure>
             </div>
@@ -730,42 +730,42 @@ include(dirname(__FILE__) . '/inc/head.php');
         </ul>
         <ul class="secu_list_box">
           <li class="w32 m_op m_op_d1">
-            <figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/secu06'); ?>" alt="ディンプルキー" loading="lazy" decoding="async">
+            <figure><img src="<?php echo getImagePath_r75('equipment/secu06'); ?>" alt="ディンプルキー" loading="lazy" decoding="async">
               <figcaption class="com-cap c000">概念図</figcaption>
             </figure>
             <p class="name">ディンプルキー</p>
             <p class="txt">複製が困難でピッキング対策を施したディンプルキーを採用しました。表裏がないリバーシブルタイプなので、解錠がスムーズに行えます。</p>
           </li>
           <li class="w32 m_op m_op_d2">
-            <figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/secu07'); ?>" alt="防犯サムターン" loading="lazy" decoding="async">
+            <figure><img src="<?php echo getImagePath_r75('equipment/secu07'); ?>" alt="防犯サムターン" loading="lazy" decoding="async">
               <figcaption class="com-cap">参考写真</figcaption>
             </figure>
             <p class="name">防犯サムターン</p>
             <p class="txt">上下のスイッチを押し込まなければサムターンが回転しない防犯構造。サムターン回しによる不正な解錠を防止します。</p>
           </li>
           <li class="w32 m_op m_op_d3">
-            <figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/secu08'); ?>" alt="鎌デッド錠" loading="lazy" decoding="async">
+            <figure><img src="<?php echo getImagePath_r75('equipment/secu08'); ?>" alt="鎌デッド錠" loading="lazy" decoding="async">
               <figcaption class="com-cap">参考写真</figcaption>
             </figure>
             <p class="name">鎌デッド錠</p>
             <p class="txt">各住戸の玄関ドアには、デッドボルトに鎌状の突起物を設けた鎌デッド錠を採用。バールなどによるこじ開けに対して優れた耐久力を誇ります。</p>
           </li>
           <li class="w32 m_op m_op_d4">
-            <figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/security_04'); ?>" alt="ドアスコープ" loading="lazy" decoding="async">
+            <figure><img src="<?php echo getImagePath_r75('equipment/security_04'); ?>" alt="ドアスコープ" loading="lazy" decoding="async">
               <figcaption class="com-cap c000">参考写真</figcaption>
             </figure>
             <p class="name">ドアスコープ</p>
             <p class="txt">外部から取り外しが困難な回り止めに空転リングを装備したシャッター付ドアスコープです。</p>
           </li>
           <li class="w32 m_op m_op_d5">
-            <figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/security_05'); ?>" alt="カラーモニター付インターホン" loading="lazy" decoding="async">
+            <figure><img src="<?php echo getImagePath_r75('equipment/security_05'); ?>" alt="カラーモニター付インターホン" loading="lazy" decoding="async">
               <figcaption class="com-cap c000">参考写真</figcaption>
             </figure>
             <p class="name">カラーモニター付<br class="_sp">インターホン</p>
             <p class="txt">カラーモニターと音声で来訪者を確認できるので安心。エントランスの解錠も行えます。</p>
           </li>
           <li class="w32 m_op m_op_d6">
-            <figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/security_06'); ?>" alt="耐震ドアガード" loading="lazy" decoding="async">
+            <figure><img src="<?php echo getImagePath_r75('equipment/security_06'); ?>" alt="耐震ドアガード" loading="lazy" decoding="async">
               <figcaption class="com-cap c000">参考写真</figcaption>
             </figure>
             <p class="name">耐震ドアガード</p>
@@ -784,21 +784,21 @@ include(dirname(__FILE__) . '/inc/head.php');
 			</div>
 			<ul class="facility_list_box">
 				<li class="w23 m_op m_op_d1">
-					<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/facility01'); ?>" alt="駐輪場・駐車場・バイク置場" loading="lazy" decoding="async">
+					<figure><img src="<?php echo getImagePath_r75('equipment/facility01'); ?>" alt="駐輪場・駐車場・バイク置場" loading="lazy" decoding="async">
 						<figcaption class="com-cap">参考写真</figcaption>
 					</figure>
 					<p class="name">駐輪場・駐車場・バイク置場</p>
 					<p class="txt">駐輪場を29台分（2段ラック式18台、スライドラック式10台、平置ラック式1台）、バイク置場3台分をご用意しています。</p>
 				</li>
 				<li class="w23 m_op m_op_d2">
-					<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/facility02'); ?>" alt="24時間対応のゴミ置場" loading="lazy" decoding="async">
+					<figure><img src="<?php echo getImagePath_r75('equipment/facility02'); ?>" alt="24時間対応のゴミ置場" loading="lazy" decoding="async">
 						<figcaption class="com-cap"></figcaption>
 					</figure>
 					<p class="name">24時間対応のゴミ置場</p>
 					<p class="txt">住人の生活サイクルに合わせて、24時間いつでもごみ出しが可能。忙しい朝に慌てて捨てにいくこともありません。</p>
 				</li>
 				<li class="w23 pet m_op m_op_d3">
-					<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/facility03'); ?>" alt="ペット飼育可" loading="lazy" decoding="async">
+					<figure><img src="<?php echo getImagePath_r75('equipment/facility03'); ?>" alt="ペット飼育可" loading="lazy" decoding="async">
 						<figcaption class="com-cap">Image</figcaption>
 					</figure>
 					<p class="name">ペット飼育可</p>
@@ -806,7 +806,7 @@ include(dirname(__FILE__) . '/inc/head.php');
 					</p>
 				</li>
 				<li class="w23 refi m_op m_op_d4">
-					<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/facility04'); ?>" alt="宅配ボックス" loading="lazy" decoding="async">
+					<figure><img src="<?php echo getImagePath_r75('equipment/facility04'); ?>" alt="宅配ボックス" loading="lazy" decoding="async">
 						<figcaption class="com-cap">参考写真</figcaption>
 					</figure>
 					<p class="name">宅配ボックス</p>
@@ -864,7 +864,7 @@ include(dirname(__FILE__) . '/inc/head.php');
         <li class="">
           <p class="name">地盤調査</p>
           <p class="txt">安心して暮らせる建物を築くために、綿密な調査を行い地盤の性質を把握した上で、構造物を設計し基礎を施工しています。</p>
-          <figure class="_sp"><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/struct01'); ?>" alt="地盤調査" loading="lazy" decoding="async">
+          <figure class="_sp"><img src="<?php echo getImagePath_r75('equipment/struct01'); ?>" alt="地盤調査" loading="lazy" decoding="async">
             <figcaption class="com-cap c000">image photo</figcaption>
           </figure>
         </li>
@@ -873,17 +873,17 @@ include(dirname(__FILE__) . '/inc/head.php');
           <p class="txt">
             地表面から約31.8m下にある砂礫層の地盤に、杭径1,500φ〜2,300φの場所打ちコンクリート杭を35.0m〜41.0mの深さまで9本打込み、建物をしっかりと支えています。          
           </p>
-          <figure class="_sp"><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/struct02'); ?>" alt="アースドリル拡頭拡底杭工法" loading="lazy" decoding="async" /></figure>
+          <figure class="_sp"><img src="<?php echo getImagePath_r75('equipment/struct02'); ?>" alt="アースドリル拡頭拡底杭工法" loading="lazy" decoding="async" /></figure>
         </li>
       </ul>
       <ul class="struct_list struct_list-2 _pc">
         <li class="">
-          <figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/struct01'); ?>" alt="地盤調査" loading="lazy" decoding="async">
+          <figure><img src="<?php echo getImagePath_r75('equipment/struct01'); ?>" alt="地盤調査" loading="lazy" decoding="async">
             <figcaption class="com-cap c000">image photo</figcaption>
           </figure>
         </li>
         <li class="">
-          <figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/struct02'); ?>" alt="アースドリル拡頭拡底杭工法" loading="lazy" decoding="async" /></figure>
+          <figure><img src="<?php echo getImagePath_r75('equipment/struct02'); ?>" alt="アースドリル拡頭拡底杭工法" loading="lazy" decoding="async" /></figure>
         </li>
       </ul>
     </div>
@@ -894,14 +894,14 @@ include(dirname(__FILE__) . '/inc/head.php');
 			<div class="struct_box">
 				<ul class="construct_list">
 					<li class="construct_item_struct04">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/struct04'); ?>" alt="耐震枠" loading="lazy" decoding="async">
+						<figure><img src="<?php echo getImagePath_r75('equipment/struct04'); ?>" alt="耐震枠" loading="lazy" decoding="async">
 							<figcaption class="com-note"></figcaption>
 						</figure>
 						<p class="name">耐震枠</p>
 						<p class="txt">震災時、建物のゆがみによる扉の閉じ込みのないよう、ドア枠と扉の間に隙間を設けた耐震枠を採用。万一の際に玄関扉から避難しやすいよう配慮しました。</p>
 					</li>
 					<li class="construct_item_struct03">
-						<figure class="struct03"><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/struct03'); ?>" alt="多層構造の外壁・戸境壁" loading="lazy" decoding="async">
+						<figure class="struct03"><img src="<?php echo getImagePath_r75('equipment/struct03'); ?>" alt="多層構造の外壁・戸境壁" loading="lazy" decoding="async">
 							<figcaption class="com-note"></figcaption>
 						</figure>
 						<p class="name">多層構造の外壁・戸境壁</p>
@@ -909,7 +909,7 @@ include(dirname(__FILE__) . '/inc/head.php');
 								class="com-note">※外壁230〜300㎜、戸境壁192㎜、乾式耐火間仕切壁136㎜</span></p>
 					</li>
 					<li class="">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/struct05'); ?>" alt="耐久性を高めるコンクリートかぶり厚" loading="lazy" decoding="async">
+						<figure><img src="<?php echo getImagePath_r75('equipment/struct05'); ?>" alt="耐久性を高めるコンクリートかぶり厚" loading="lazy" decoding="async">
 						</figure>
 						<p class="name">耐久性を高めるコンクリートかぶり厚</p>
 						<p class="txt">
@@ -917,40 +917,40 @@ include(dirname(__FILE__) . '/inc/head.php');
 					</li>
 					<li class="">
 						<figure class="struct06">
-              <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/struct06'); ?>" alt="コンクリート強度" loading="lazy" decoding="async">
+              <img src="<?php echo getImagePath_r75('equipment/struct06'); ?>" alt="コンクリート強度" loading="lazy" decoding="async">
 						</figure>
 						<p class="name">コンクリート強度</p>
 						<p class="txt">
 							設計基準圧縮強度30N/m㎡以上の高い強度を持つコンクリートを使用しています。コンクリートの強度を表す指標、水とセメントとの割合を示す水セメント比も50％以下です。</p>
 					</li>
 					<li class="">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/struct07'); ?>" alt="二重床・二重天井" loading="lazy" decoding="async">
+						<figure><img src="<?php echo getImagePath_r75('equipment/struct07'); ?>" alt="二重床・二重天井" loading="lazy" decoding="async">
 						</figure>
 						<p class="name">二重床・二重天井</p>
 						<p class="txt font_ls0">上下階への音漏れの抑制、また配線のメンテナンスや将来のリフォームにも有効な二重床・二重天井構造を採用しています。</p>
 					</li>
 					<li class="construct_item_struct08">
 						<figure class="struct08">
-              <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/struct08'); ?>" alt="ダブル配筋" loading="lazy" decoding="async">
+              <img src="<?php echo getImagePath_r75('equipment/struct08'); ?>" alt="ダブル配筋" loading="lazy" decoding="async">
 						</figure>
 						<p class="name">ダブル配筋</p>
 						<p class="txt">主要な壁や床の鉄筋には、コンクリート中の鉄筋が二重のダブル配筋を採用し、耐久性を確保しました。</p>
 					</li>
 					<li class="">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/struct09'); ?>" alt="水セメント比" loading="lazy" decoding="async">
+						<figure><img src="<?php echo getImagePath_r75('equipment/struct09'); ?>" alt="水セメント比" loading="lazy" decoding="async">
 						</figure>
 						<p class="name">水セメント比</p>
 						<p class="txt">水の比率を低く抑えることでコンクリートの収縮を低く抑え、ひび割れも起こりにくい耐久性の高い建物を実現しています。</p>
 					</li>
 					<li class="construct_item_struct10">
-						<figure><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/struct10'); ?>" alt="標準貫入試験（ボーリング調査）" loading="lazy" decoding="async">
+						<figure><img src="<?php echo getImagePath_r75('equipment/struct10'); ?>" alt="標準貫入試験（ボーリング調査）" loading="lazy" decoding="async">
 							<figcaption class="com-note"></figcaption>
 						</figure>
 						<p class="name">標準貫入試験（ボーリング調査）</p>
 						<p class="txt">地盤の固さや締まり具合、土層の構成を判別するための数値（N値）を得るための標準貫入試験（ボーリング調査）といった入念な調査を行い、これらを通じて得たデータをもとにマンションの基礎設計を実施します。</p>
 					</li>
 					<li class="insurance">
-						<figure class="img"><img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/struct11'); ?>" alt="住宅瑕疵保険" loading="lazy" decoding="async">
+						<figure class="img"><img src="<?php echo getImagePath_r75('equipment/struct11'); ?>" alt="住宅瑕疵保険" loading="lazy" decoding="async">
 						</figure>
 						<p class="txt">
               新築マンションの場合、基本構造部分の瑕疵については売主が１０年間保証するよう法律で義務付けられていますが、この保証をより確実にするため、株式会社ハウスジーメンの住宅瑕疵担保責任保険が付保されております。この保険は事業者が契約者となる保険ですが、主要構造部に起因する瑕疵が発生し事業者が倒産等の場合には直接住宅取得者様に保険金が支払われる等、消費者保護を目的とした住宅瑕疵担保履行法に基づく保険です。            </p>
@@ -969,10 +969,10 @@ include(dirname(__FILE__) . '/inc/head.php');
         <p class="com-lead m_op m_op_d1">スマートフォンで家電を操作。IoTで未来型の快適生活を満喫！</p>
 				<div class="smart_main_wrap">
           <div class="smart_cont1_box m_op m_op_d1">
-            <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/smart_cont1'); ?>" alt="音声で家電を操作。" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r75('equipment/smart_cont1'); ?>" alt="音声で家電を操作。" loading="lazy" decoding="async">
           </div>
           <div class="smart_cont2_box m_op m_op_d2">
-            <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/smart_cont2'); ?>" alt="スマホを家電のリモコンに。" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r75('equipment/smart_cont2'); ?>" alt="スマホを家電のリモコンに。" loading="lazy" decoding="async">
           </div>
 				</div>
 				<div class="smart_cont3_box f-sans m_op">
@@ -981,18 +981,18 @@ include(dirname(__FILE__) . '/inc/head.php');
             <div class="multi-1 m_op m_op_d1">
               <div class="logo">
                 <figure class="logo-img">
-                  <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/multimedia01'); ?>" alt="インターネットマンション" loading="lazy" decoding="async">
+                  <img src="<?php echo getImagePath_r75('equipment/multimedia01'); ?>" alt="インターネットマンション" loading="lazy" decoding="async">
                 </figure>
               </div>
             </div>
             <div class="multi-2 m_op m_op_d2">
                 <figure >
-                  <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/multimedia02'); ?>" alt="インターネットマンション" loading="lazy" decoding="async">
+                  <img src="<?php echo getImagePath_r75('equipment/multimedia02'); ?>" alt="インターネットマンション" loading="lazy" decoding="async">
                 </figure>
             </div>
             <div class="multi-3 m_op m_op_d3">
               <figure class="multi-2-img">
-                <img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/multimedia03'); ?>" alt="インターネットマンション" loading="lazy" decoding="async">
+                <img src="<?php echo getImagePath_r75('equipment/multimedia03'); ?>" alt="インターネットマンション" loading="lazy" decoding="async">
               </figure>
             </div>
           </div>
@@ -1013,7 +1013,7 @@ include(dirname(__FILE__) . '/inc/head.php');
 				<div class="lBox">
 					<div class="flex_b_c m_op">
 						<figure>
-							<img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/smart_08'); ?>" alt="LUUP" loading="lazy" decoding="async">
+							<img src="<?php echo getImagePath_r75('equipment/smart_08'); ?>" alt="LUUP" loading="lazy" decoding="async">
 						</figure>
 						<p class="luup_ttl">
 							LUUPは、電動・小型・一人乗りのマイクロモビリティのシェアリングサービスです。
@@ -1025,28 +1025,28 @@ include(dirname(__FILE__) . '/inc/head.php');
 				</div>
 				<div class="rBox m_op m_op_d2">
 					<figure>
-						<img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/smart_09'); ?>" alt="LUUP" loading="lazy" decoding="async">
+						<img src="<?php echo getImagePath_r75('equipment/smart_09'); ?>" alt="LUUP" loading="lazy" decoding="async">
 					</figure>
 				</div>
 			</div>
 			<div class="luup_body">
 				<div class="lBox">
 					<figure class="m_op m_op_d1">
-						<img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/smart_10'); ?>" alt="LUUP" loading="lazy" decoding="async">
+						<img src="<?php echo getImagePath_r75('equipment/smart_10'); ?>" alt="LUUP" loading="lazy" decoding="async">
 					</figure>
 					<figure class="m_op m_op_d2">
-						<img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/smart_11'); ?>" alt="LUUP" loading="lazy" decoding="async">
+						<img src="<?php echo getImagePath_r75('equipment/smart_11'); ?>" alt="LUUP" loading="lazy" decoding="async">
 					</figure>
 					<figure class="m_op m_op_d3">
-						<img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/smart_12'); ?>" alt="LUUP" loading="lazy" decoding="async">
+						<img src="<?php echo getImagePath_r75('equipment/smart_12'); ?>" alt="LUUP" loading="lazy" decoding="async">
 					</figure>
 					<figure class="m_op m_op_d4">
-						<img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/smart_13'); ?>" alt="LUUP" loading="lazy" decoding="async">
+						<img src="<?php echo getImagePath_r75('equipment/smart_13'); ?>" alt="LUUP" loading="lazy" decoding="async">
 					</figure>
 				</div>
 				<div class="rBox m_op m_op_d1">
 					<figure>
-						<img src="<?php echo getImagePath_honjo_azumabashi_3('equipment/smart_14'); ?>" alt="LUUP" loading="lazy" decoding="async">
+						<img src="<?php echo getImagePath_r75('equipment/smart_14'); ?>" alt="LUUP" loading="lazy" decoding="async">
 					</figure>
 				</div>
 			</div>

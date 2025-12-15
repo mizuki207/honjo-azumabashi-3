@@ -13,7 +13,7 @@ include(dirname(__FILE__) . '/inc/head.php');
 
   <section class="main com-main">
     <figure class="main_img m_op">
-      <img src="<?php echo getImagePath_honjo_azumabashi_3('plan/plan_fv'); ?>" alt="C TYPE" decoding="async">
+      <img src="<?php echo getImagePath_r75('plan/plan_fv'); ?>" alt="C TYPE" decoding="async">
       <figcaption class="com-cap black">image photo</figcaption>
     </figure>
     <h1 class="com-main_txt m_op">PLAN</h1>
