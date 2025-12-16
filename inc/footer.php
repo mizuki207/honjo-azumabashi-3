@@ -1,4 +1,4 @@
-<?php if (!is_page('honjo-Azumabashi-3')): ?>
+<?php if (!is_page('r76')): ?>
   <?php include(dirname(__FILE__) . '/cbtn.php'); ?>
 <?php endif; ?>
 

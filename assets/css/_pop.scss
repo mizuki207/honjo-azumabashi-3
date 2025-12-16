@@ -166,7 +166,7 @@
         margin: 0 auto !important;
         display: block !important;
         text-align: center !important;
-        
+
         img {
           margin: 0 auto !important;
           display: block !important;
@@ -199,36 +199,6 @@
           height: auto;
           margin-right: 10px;
         }
-      }
-    }
-  }
-}
-@media print {
-  #type .sec1 {
-    padding: 20px 0 0;
-  }
-  #accessmap {
-    h2 {
-      padding: 20px auto;
-    }
-    .accessmap_cont {
-      padding: 0 !important;
-      margin: 0 auto !important;
-      display: flex !important;
-      flex-direction: column !important;
-      align-items: center !important;
-      justify-content: center !important;
-    }
-    .map {
-      width: 100% !important;
-      max-width: 100% !important;
-      margin: 0 auto !important;
-      display: block !important;
-      text-align: center !important;
-      
-      img {
-        margin: 0 auto !important;
-        display: block !important;
       }
     }
   }

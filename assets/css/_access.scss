@@ -1622,7 +1622,6 @@
   }
 
   footer .footer_com-note {
-    // 【修正必要】ガイドライン: !importantの使用を避け、CSSの優先順位を適切に調整してください
-    display: block !important;
+    display: none;
   }
 }

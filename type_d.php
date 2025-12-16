@@ -40,7 +40,7 @@ include(dirname(__FILE__) . '/inc/head.php');
         </div>
       </div>
       <figure class="type_img m_op m_op_d2">
-        <img src="<?php echo h($path_img); ?>/plan/d.png" alt="D TYPE 間取り図" loading="lazy" decoding="async">
+        <img src="<?php echo h($path_img); ?>/plan/d.svg" alt="D TYPE 間取り図" loading="lazy" decoding="async">
       </figure>
     </div>
     <a href="javascript:void(0);" onClick="window.print();" class="btn_over btn_print">印刷する</a>

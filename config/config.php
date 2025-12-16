@@ -133,7 +133,7 @@ function getOgImagePath_honjo_azumabashi_3($relativePath)
 $availability_url = '';
 $current_post_title = "本所吾妻橋Ⅲ";  // 物件名を設定
 
-// assets カスタム投稿タイプから同じパーマリンク(r75)の投稿を検索
+// assets カスタム投稿タイプから同じパーマリンク(r76)の投稿を検索
 $args = array(
   'post_type' => 'assets',
   'posts_per_page' => -1 // すべての投稿を取得

@@ -4,7 +4,7 @@
 <div id="wrapper">
   <!-- headerここから -->
   <header>
-	  <h1 class="header_logo"><a href="<?php echo h($path_link); ?>/"><img src="<?php echo h($path_img); ?>/common/h_logo.svg" alt="リルシア横濱鶴見Ⅳ" decoding="async"></a></h1>
+	  <h1 class="header_logo"><a href="<?php echo h($path_link); ?>/"><img src="<?php echo h($path_img); ?>/common/h_logo.svg" alt="本所吾妻橋Ⅲ" decoding="async"></a></h1>
     <ul class="header_nav">
       <li><a href="<?php echo h($availability_url); ?>" target="_blank"><img src="<?php echo h($path_img); ?>/common/nav_outline.svg" alt="空室情報" loading="lazy" decoding="async">空室情報</a></li>
       <li><a href="<?php echo h($path_link); ?>/outline"><img src="<?php echo h($path_img); ?>/common/nav_outline.svg" alt="物件概要" loading="lazy" decoding="async">物件概要</a></li>

@@ -39,19 +39,15 @@ include(dirname(__FILE__) . '/inc/head.php');
         </div>
       </div>
       <figure class="type_img m_op m_op_d2">
-        <img src="<?php echo h($path_img); ?>/plan/a.png" alt="A1 TYPE 間取り図" loading="lazy" decoding="async">
+        <img src="<?php echo h($path_img); ?>/plan/a.svg" alt="A1 TYPE 間取り図" loading="lazy" decoding="async">
       </figure>
     </div>
     <a href="javascript:void(0);" onClick="window.print();" class="btn_over btn_print">印刷する</a>
   </section>
-
   <footer>
-  <?php
-  $note = "";
-  include(dirname(__FILE__) . '/inc/footer.php');
-  ?>
-  <script type="text/javascript" src="<?php echo h($path_js); ?>/jquery.inview.min.js"></script>
-  <script type="text/javascript" src="<?php echo h($path_js); ?>/page.js"></script>
+    <?php include(dirname(__FILE__) . '/inc/footer.php');?>
+    <script type="text/javascript" src="<?php echo h($path_js); ?>/jquery.inview.min.js"></script>
+    <script type="text/javascript" src="<?php echo h($path_js); ?>/page.js"></script>
   </footer>
 </body>
 
