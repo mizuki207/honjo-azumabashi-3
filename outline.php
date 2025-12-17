@@ -48,7 +48,8 @@ include(dirname(__FILE__) . '/inc/head.php');
             <p>都営地下鉄浅草線「本所吾妻橋」駅 徒歩4分<br>
               東武スカイツリーライン「とうきょうスカイツリー」駅 徒歩11分<br>
               東京メトロ銀座線、都営地下鉄浅草線「浅草」駅 徒歩13分<br>
-              東武スカイツリーライン、東京メトロ半蔵門線、京成押上線、都営地下鉄浅草線「押上」駅 徒歩14分
+              東武スカイツリーライン、東京メトロ半蔵門線、京成押上線、<br>
+              都営地下鉄浅草線「押上」駅 徒歩14分
             </p>
           </div>
           <div class="outline_table_tr">
@@ -205,6 +206,7 @@ include(dirname(__FILE__) . '/inc/head.php');
   <footer>
     <?php
     $note = "";
+    $note_lines = [];
     include(dirname(__FILE__) . '/inc/footer.php');
     ?>
     <script type="text/javascript" src="<?php echo h($path_js); ?>/jquery.inview.min.js"></script>

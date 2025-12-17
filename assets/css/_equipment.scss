@@ -345,11 +345,299 @@
   }
 
   // ============================================
+  // facisani-section
+  // ============================================
+  .facisani-section {
+    padding: clamp(20px, 3vw, 30px) 0;
+
+    @media screen and (max-width: 768px) {
+      padding: clamp(25px, 4vw, 35px) 0 0;
+    }
+
+    .ttl_box {
+      width: 100%;
+      max-width: 1110px;
+      margin-inline: auto;
+      @media screen and (max-width: 768px) {
+        width: 90%;
+      }
+
+      h3 {
+        font-family: 'Cinzel', serif;
+        font-size: clamp(28px, 3vw, 36px);
+        line-height: 0.6;
+        letter-spacing: 0.1em;
+        color: #000;
+        margin: 0;
+        border-bottom: 1px solid rgba(#000000, 0.5);
+
+        @media screen and (max-width: 768px) {
+          padding-bottom: 10px;
+          letter-spacing: 0.2em;
+        }
+      }
+    }
+
+    .equip_twin {
+      @include flex_b;
+      gap: 2%;
+      margin-top: clamp(30px, 4vw, 50px);
+      align-items: stretch;
+
+      @media screen and (max-width: 768px) {
+        flex-direction: column;
+        gap: 0;
+        align-items: flex-start;
+      }
+
+      .equip_box {
+        width: 49%;
+        display: flex;
+        flex-direction: column;
+
+        @media screen and (max-width: 768px) {
+          width: 100%;
+          margin-bottom: 40px;
+        }
+
+        .equip_list {
+          flex: 1;
+          display: flex;
+          flex-direction: column;
+        }
+      }
+    }
+
+    .equip_list {
+      .name {
+        font-size: clamp(14px, 3vw, 17px);
+        font-weight: 800;
+        color: #000003;
+        text-align: center;
+        margin: 12px 0 10px;
+        line-height: 1.2;
+        letter-spacing: 0.04em;
+
+        @media screen and (max-width: 768px) {
+          font-size: 4vw;
+          margin: 2vw 0;
+        }
+      }
+
+      .txt {
+        font-size: clamp(12px, 3vw, 14px);
+        letter-spacing: 0.03em;
+        line-height: calc(25 / 15);
+        color: #231815;
+
+        span {
+          font-size: 12px;
+        }
+      }
+
+      .sani {
+        display: grid;
+        grid-template-columns: 50% 50%;
+        grid-template-rows: 1fr 1fr;
+        gap: 2%;
+        align-items: stretch;
+        flex: 1;
+        min-height: 0;
+
+        @media screen and (max-width: 768px) {
+          grid-template-columns: 100%;
+          grid-template-rows: auto;
+          gap: 0;
+          align-items: start;
+          flex: none;
+          min-height: auto;
+        }
+
+        .left-column {
+          grid-column: 1;
+          grid-row: 1 / -1;
+          margin-bottom: 0;
+          display: flex;
+          align-items: stretch;
+
+          @media screen and (max-width: 768px) {
+            grid-column: 1;
+            grid-row: 1;
+            margin-bottom: 5%;
+            display: block;
+          }
+
+          &.--sanitary,
+          &.--toilet {
+            grid-row: 1 / -1;
+
+            @media screen and (max-width: 768px) {
+              grid-row: 1;
+            }
+          }
+
+          figure {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: stretch;
+            margin: 0;
+
+            @media screen and (max-width: 768px) {
+              height: auto;
+              display: block;
+            }
+
+            img,
+            picture {
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+              display: block;
+
+              @media screen and (max-width: 768px) {
+                height: auto;
+                object-fit: contain;
+              }
+            }
+          }
+        }
+
+        .right-top {
+          grid-column: 2;
+          grid-row: 1;
+          margin-bottom: 0;
+          display: flex;
+          flex-direction: column;
+
+          @media screen and (max-width: 768px) {
+            grid-column: 1;
+            grid-row: 2;
+            margin-bottom: 5%;
+          }
+
+          figure {
+            width: 100%;
+            margin-bottom: 10px;
+            flex-shrink: 0;
+
+            img {
+              width: 100%;
+              height: auto;
+              display: block;
+            }
+          }
+
+          .name {
+            margin-bottom: 8px;
+            flex-shrink: 0;
+          }
+
+          .txt {
+            margin-bottom: 0;
+            flex: 1;
+          }
+        }
+
+        .right-bottom {
+          grid-column: 2;
+          grid-row: 2;
+          margin-bottom: 0;
+          display: flex;
+          flex-direction: column;
+
+          @media screen and (max-width: 768px) {
+            grid-column: 1;
+            grid-row: 3;
+            margin-bottom: 5%;
+          }
+
+          figure {
+            width: 100%;
+            margin-bottom: 10px;
+            flex-shrink: 0;
+
+            img {
+              width: 100%;
+              height: auto;
+              display: block;
+            }
+          }
+
+          .name {
+            margin-bottom: 8px;
+            flex-shrink: 0;
+          }
+
+          .txt {
+            margin-bottom: 0;
+            flex: 1;
+          }
+        }
+
+        .--toilet-split {
+          grid-row: 1 / -1;
+          display: flex;
+          flex-direction: column;
+          gap: 15px;
+          align-items: stretch;
+
+          @media screen and (max-width: 768px) {
+            grid-row: 2 / 4;
+          }
+
+          > div {
+            width: 100%;
+            flex-shrink: 0;
+          }
+
+          .toilet_text-box {
+            border-top: 2px dotted #333;
+            margin-top: 50px;
+            flex: 1;
+
+            @media screen and (min-width: 1000px) {
+              display: none;
+            }
+
+            &._style1000 {
+              @media screen and (min-width: 1000px) {
+                display: block;
+                width: 80%;
+                margin: 55px auto 0;
+                padding-top: 15px;
+              }
+
+              @media screen and (max-width: 999px) {
+                display: none;
+              }
+            }
+          }
+        }
+
+        .--toilet {
+          .toilet_text-box {
+            @media screen and (min-width: 768px) {
+              display: none;
+            }
+
+            &._style768 {
+              display: block;
+              @media screen and (min-width: 768px) {
+                display: none;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  // ============================================
   // 1R / 2LDK type section
   // ============================================
 
   // 特定のスタイル調整
-
   .ldk_ttl {
     @include fs31;
     text-align: center;
@@ -867,11 +1155,19 @@
     .secu_t1 {
       border-bottom: 1px solid #000;
       padding-bottom: 4px;
-      margin-bottom: 20px;
+      margin-bottom: 25px;
     }
 
     .secu_t2 {
       margin-bottom: 30px;
+    }
+    .img_box {
+      display: flex;
+      gap: 20px;
+      .img {
+        max-width: 300px;
+        width: 100%;
+      }
     }
 
     .secu_main_wrap {
@@ -1166,7 +1462,6 @@
 
         .img_box {
           width: 46%;
-
           @media screen and (max-width: 768px) {
             width: 100%;
             margin-top: 4%;
@@ -1184,6 +1479,12 @@
       }
 
       .alsok_box {
+        .tbox {
+          figure {
+            max-width: 115px;
+            width: 100%;
+          }
+        }
         @media screen and (max-width: 768px) {
           width: 100%;
         }
@@ -1211,11 +1512,10 @@
           gap: 20px;
 
           .secu_t2 {
-            @include fs12;
+            font-size: 14px;
             margin: 0;
             width: 70%;
             line-height: calc(20 / 12);
-            letter-spacing: 0;
           }
 
           .img {
@@ -1227,7 +1527,7 @@
           width: 50%;
 
           .alsok_map {
-            margin-top: 13vw;
+            margin-top: 6vw;
             padding-right: 6%;
             @media screen and (max-width: 768px) {
               margin: 5vw auto 0;
@@ -1303,7 +1603,7 @@
           }
 
           .tbox {
-            margin-top: 8vw;
+            // margin-top: 8vw;
             width: 100%;
 
             @media screen and (max-width: 768px) {
@@ -1891,7 +2191,7 @@
       background: #fff;
       max-width: 1440px;
       margin: 0 auto;
-      padding: 0 9.8% 0;
+      padding: 3vw 9.8% 0;
 
       @media screen and (max-width: 768px) {
         padding: 5vw 4vw 3vw;

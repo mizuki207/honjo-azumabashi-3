@@ -47,7 +47,8 @@ include(dirname(__FILE__) . '/inc/head.php');
   </section>
   <footer>
   <?php
-  $note = "";
+    $note = "";
+    $note_lines = [];
   include(dirname(__FILE__) . '/inc/footer.php');
   ?>
   <script type="text/javascript" src="<?php echo h($path_js); ?>/jquery.inview.min.js"></script>

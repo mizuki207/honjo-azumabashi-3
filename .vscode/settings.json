@@ -69,12 +69,11 @@
     {
       "format": "expanded",
       "extensionName": ".css",
-      "savePath": "/assets/css",
-      "savePathSegmentKeys": null,
-      "savePathReplaceSegmentsWith": null
+      "savePath": null
     }
   ],
-  "liveSassCompile.settings.excludeList": ["**/node_modules/**", "**/.vscode/**"],
+  "liveSassCompile.settings.excludeList": ["**/node_modules/**", "**/.vscode/**", "**/gulp/**"],
   "liveSassCompile.settings.generateMap": true,
-  "liveSassCompile.settings.autoprefix": []
+  "liveSassCompile.settings.autoprefix": [],
+  "liveSassCompile.settings.includeItems": ["assets/css/**/*.scss"]
 }

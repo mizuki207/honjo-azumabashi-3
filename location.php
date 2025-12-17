@@ -64,141 +64,6 @@ include(dirname(__FILE__) . '/inc/head.php');
           </figure>
         </div>
       </div>
-      <div class="area_list m_down">
-        <div class="area_item area_item--oshiage m_down">
-          <div class="area_header">
-            <div class="area_header_main">
-              <h3 class="area_ttl_jp">押上</h3>
-              <span class="area_ttl_en">OSHIAGE</span>
-            </div>
-            <div class="area_header_line_bottom"></div>
-            <p class="area_subtitle">国内外から観光客が集まる<br class="_sp">世界的観光地。</p>
-          </div>
-          <div class="area_img_set">
-            <figure class="area_img_set_item">
-              <img src="<?php echo getImagePath_r75('/location/oshiage_img1'); ?>" alt="押上エリアの風景" loading="lazy" decoding="async">
-            </figure>
-            <figure class="area_img_set_item">
-              <img src="<?php echo getImagePath_r75('/location/oshiage_img2'); ?>" alt="押上エリアの風景" loading="lazy" decoding="async">
-            </figure>
-          </div>
-          <div class="area_lead_text">
-            <p class="area_lead">感動的な時間を楽しめる東京スカイツリータウン®。</p>
-          </div>
-          <div class="area_attractions">
-            <div class="area_attraction_item m_op m_op_d1">
-              <figure class="area_attraction_img">
-                <img class="area_attraction_img_set" src="<?php echo getImagePath_r75('/location/tokyo_soramachi'); ?>" alt="東京ソラマチ" loading="lazy" decoding="async">
-              </figure>
-              <h4 class="area_attraction_ttl">東京ソラマチ</h4>
-              <p class="area_attraction_desc">
-                東京スカイツリー直結の大型商業施設。多彩なショップとグルメ、プラネタリウムや水族館も楽しめます。
-              </p>
-            </div>
-            <div class="area_attraction_item m_op m_op_d2">
-              <figure class="area_attraction_img">
-                <img src="<?php echo getImagePath_r75('/location/oshiage_planetarium'); ?>" alt="コニカミノルタ プラネタリウム・天空" loading="lazy" decoding="async">
-              </figure>
-              <h4 class="area_attraction_ttl">コニカミノルタ プラネタリウム"天空"</h4>
-              <p class="area_attraction_desc">幻想的な星空と音楽を組み合わせたエンターテイメントプラネタリウム。癒やしのひとときを満喫できます。</p>
-            </div>
-            <div class="area_attraction_item m_op m_op_d3">
-              <figure class="area_attraction_img">
-                <img src="<?php echo getImagePath_r75('/location/sumida_aquarium'); ?>" alt="すみだ水族館" loading="lazy" decoding="async">
-              </figure>
-              <h4 class="area_attraction_ttl">すみだ水族館</h4>
-              <p class="area_attraction_desc">仕事帰りや休日にふらっと立ち寄れる癒やしスポット。季節ごとのイベントや体験プログラムを楽しめます。</p>
-            </div>
-          </div>
-          <div class="area_economic_effect">
-            <h3 class="area_economic_ttl m_op">東京スカイツリータウン®がもたらす経済効果</h3>
-            <div class="area_economic_data">
-              <div class="area_economic_data_item m_op m_op_d1">
-                <figure>
-                  <img src="<?php echo getImagePath_r75('/location/economic_effect'); ?>" alt="東京スカイツリータウン®がもたらす経済効果のデータ" loading="lazy" decoding="async">
-                </figure>
-              </div>
-              <small class="area_economic_data_note">
-                ※1：関西大学プレスリリース「東京スカイツリー開業10年の経済効果は約7,813億7,201万円」<br class="_sp">
-                （2022年5月31日発表）。<br>
-                ※2：東武鉄道株式会社ニュースリリース「東京スカイツリータウンは開業12周年を迎えました」<br class="_sp">
-                （2024年5月22日発表）。
-              </small>
-            </div>
-          </div>
-        </div>
-
-        <div class="area_item m_down">
-          <div class="area_header">
-            <div class="area_header_main">
-              <h3 class="area_ttl_jp">錦糸町</h3>
-              <span class="area_ttl_en">KINSHICHO</span>
-            </div>
-            <div class="area_header_line_bottom"></div>
-            <p class="area_subtitle">
-              商業とビジネスで賑わう<br class="_sp">東京七大副都心。
-            </p>
-          </div>
-          <div class="area_content area_content--kinshicho">
-            <div class="area_facilities_top">
-              <div class="area_facilities_bottom_row">
-                <div class="area_facility_item area_facility_item--simple m_op m_op_d1">
-                  <figure class="area_facility_img">
-                    <img src="<?php echo getImagePath_r75('/location/kinshicho_parco'); ?>" alt="錦糸町PARCO" loading="lazy" decoding="async">
-                    <p class="area_facility_label">錦糸町PARCO</p>
-                  </figure>
-                </div>
-                <div class="area_facility_item area_facility_item--simple m_op m_op_d2">
-                  <figure class="area_facility_img">
-                    <img src="<?php echo getImagePath_r75('/location/kinshicho_arcakit'); ?>" alt="アルカキット錦糸町" loading="lazy" decoding="async">
-                    <p class="area_facility_label">アルカキット錦糸町</p>
-                  </figure>
-                </div>
-              </div>
-
-              <div class="area_termina_wrap">
-                <div class="area_facility_item area_facility_item--termina m_op m_op_d3">
-                  <figure class="area_facility_img">
-                    <img src="<?php echo getImagePath_r75('/location/kinshicho_termina'); ?>" alt="錦糸町テルミナ" loading="lazy" decoding="async">
-                    <p class="area_facility_label">錦糸町テルミナ</p>
-                  </figure>
-                </div>
-                <div class="area_intro m_op m_op_d4">
-                  <h3 class="area_intro_ttl">多くのショッピング施設が集結。</h3>
-                  <p class="area_intro_desc">100店舗以上のショップが集う錦糸町テルミナをはじめ、シネマコンプレックスもあるアルカキット錦糸町、バリエーション豊かな専門店が並ぶ錦糸町PARCOなどのほか、オフィスビルが林立し賑わいの都市エリアを形成しています。</p>
-                </div>
-              </div>
-            </div>
-            <div class="area_facilities_bottom">
-              <div class="area_facility_item area_facility_item--with_desc m_op m_op_d1">
-                <figure class="area_facility_img">
-                  <img src="<?php echo getImagePath_r75('/location/kinshicho_olinas'); ?>" alt="オリナス錦糸町" loading="lazy" decoding="async">
-                  <p class="area_facility_label">オリナス錦糸町</p>
-                </figure>
-                <h4 class="area_facility_ttl">オリナス錦糸町</h4>
-                <p class="area_facility_desc">約100店舗のショップ&レストラン、シネマコンプレックスからなる商業施設、錦糸町のランドマークの一つとなっています。</p>
-              </div>
-              <div class="area_facility_item area_facility_item--with_desc m_op m_op_d2">
-                <figure class="area_facility_img">
-                  <img src="<?php echo getImagePath_r75('/location/kinshicho_marui'); ?>" alt="錦糸町マルイ" loading="lazy" decoding="async">
-                  <p class="area_facility_label">錦糸町マルイ</p>
-                </figure>
-                <h4 class="area_facility_ttl">錦糸町マルイ</h4>
-                <p class="area_facility_desc">生鮮食品からファッション、日用雑貨などが揃い、上層階にはスポーツジムやイベント会場、フットサル場などがある百貨店です。</p>
-              </div>
-              <div class="area_facility_item area_facility_item--with_desc m_op m_op_d3">
-                <figure class="area_facility_img">
-                  <img src="<?php echo getImagePath_r75('/location/kinshicho_plaza'); ?>" alt="錦糸町プラザビル" loading="lazy" decoding="async">
-                  <p class="area_facility_label">錦糸町プラザビル</p>
-                </figure>
-                <h4 class="area_facility_ttl">錦糸町プラザビル</h4>
-                <p class="area_facility_desc">錦糸町駅徒歩1分にある飲食店ビル、中華や居酒屋・寿司・焼き肉・ラーメン・蕎麦など個性豊かなグルメが揃っています。</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
       <div class="nihonbashi_list">
         <div class="nihonbashi_header m_down">
           <div class="nihonbashi_header_line"></div>
@@ -368,8 +233,6 @@ include(dirname(__FILE__) . '/inc/head.php');
           </div>
         </div>
       </div>
-    </div>
-
     <div class="value_wrap">
       <div>
         <div class="value_header m_down">
@@ -445,8 +308,182 @@ include(dirname(__FILE__) . '/inc/head.php');
         </div>
       </div>
     </div>
-  </section>
+      <div class="area_list m_down">
+        <div class="area_item area_item--oshiage m_down">
+          <div class="area_header">
+            <div class="area_header_main">
+              <h3 class="area_ttl_jp">押上</h3>
+              <span class="area_ttl_en">OSHIAGE</span>
+            </div>
+            <div class="area_header_line_bottom"></div>
+            <p class="area_subtitle">国内外から観光客が集まる<br class="_sp">世界的観光地。</p>
+          </div>
+          <div class="area_img_set">
+            <figure class="area_img_set_item">
+              <img src="<?php echo getImagePath_r75('/location/oshiage_img1'); ?>" alt="押上エリアの風景" loading="lazy" decoding="async">
+            </figure>
+            <figure class="area_img_set_item">
+              <img src="<?php echo getImagePath_r75('/location/oshiage_img2'); ?>" alt="押上エリアの風景" loading="lazy" decoding="async">
+            </figure>
+          </div>
+          <div class="area_lead_text">
+            <p class="area_lead">感動的な時間を楽しめる東京スカイツリータウン®。</p>
+          </div>
+          <div class="area_attractions">
+            <div class="area_attraction_item m_op m_op_d1">
+              <figure class="area_attraction_img">
+                <img class="area_attraction_img_set" src="<?php echo getImagePath_r75('/location/tokyo_soramachi'); ?>" alt="東京ソラマチ" loading="lazy" decoding="async">
+              </figure>
+              <h4 class="area_attraction_ttl">東京ソラマチ</h4>
+              <p class="area_attraction_desc">
+                東京スカイツリー直結の大型商業施設。多彩なショップとグルメ、プラネタリウムや水族館も楽しめます。
+              </p>
+            </div>
+            <div class="area_attraction_item m_op m_op_d2">
+              <figure class="area_attraction_img">
+                <img src="<?php echo getImagePath_r75('/location/oshiage_planetarium'); ?>" alt="コニカミノルタ プラネタリウム・天空" loading="lazy" decoding="async">
+              </figure>
+              <h4 class="area_attraction_ttl">コニカミノルタ プラネタリウム"天空"</h4>
+              <p class="area_attraction_desc">幻想的な星空と音楽を組み合わせたエンターテイメントプラネタリウム。癒やしのひとときを満喫できます。</p>
+            </div>
+            <div class="area_attraction_item m_op m_op_d3">
+              <figure class="area_attraction_img">
+                <img src="<?php echo getImagePath_r75('/location/sumida_aquarium'); ?>" alt="すみだ水族館" loading="lazy" decoding="async">
+              </figure>
+              <h4 class="area_attraction_ttl">すみだ水族館</h4>
+              <p class="area_attraction_desc">仕事帰りや休日にふらっと立ち寄れる癒やしスポット。季節ごとのイベントや体験プログラムを楽しめます。</p>
+            </div>
+          </div>
+          <div class="area_economic_effect">
+            <h3 class="area_economic_ttl m_op">東京スカイツリータウン®がもたらす経済効果</h3>
+            <div class="area_economic_data">
+              <div class="area_economic_data_item m_op m_op_d1">
+                <figure>
+                  <img src="<?php echo getImagePath_r75('/location/economic_effect'); ?>" alt="東京スカイツリータウン®がもたらす経済効果のデータ" loading="lazy" decoding="async">
+                </figure>
+              </div>
+              <small class="area_economic_data_note">
+                ※1：関西大学プレスリリース「東京スカイツリー開業10年の経済効果は約7,813億7,201万円」<br class="_sp">
+                （2022年5月31日発表）。<br>
+                ※2：東武鉄道株式会社ニュースリリース「東京スカイツリータウンは開業12周年を迎えました」<br class="_sp">
+                （2024年5月22日発表）。
+              </small>
+            </div>
+          </div>
+        </div>
+        <div class="access_development">
+          <div class="access_development_container">
+            <div class="access_development_content">
+              <div class="access_development_wrap">
+                <div class="access_development_left">
+                  <div class="m_down m_down_on">
+                    <figure>
+                      <img src="<?php echo getImagePath_r75('location/location_development_ttl'); ?>" alt="ACCESS INFORMATION" loading="lazy" decoding="async">
+                    </figure>
+                  </div>
 
+                  <h2 class="access_development_ttl com-ttl m_down m_down_on">
+                    東武鉄道が主体となり<br>
+                    東京スカイツリー®周辺で再開発事業
+                  </h2>
+                  <p class="access_development_txt com-txt m_op m_op_on">
+                    東武鉄道が、東京スカイツリー®周辺において社有地を活用した再開発事業を検討しています。<br>
+                    高架下空間を活用した開発や、東京ソラマチの増床も視野に入れており、2030年代半ばの完成を目指して事業の検討が進められています。
+                  </p>
+                </div>
+                <div class="access_development_right">
+                  <figure class="access_development_img m_op m_op_on">
+                    <img src="<?php echo getImagePath_r75('location/location_development_img'); ?>" alt="再開発事業イメージ" loading="lazy" decoding="async">
+                  </figure>
+                </div>
+              </div>
+            </div>
+            <div class="access_development_map m_op">
+              <div class="access_development_list m_op m_op_on">
+                <div class="access_development_item">高架下空間の活用</div>
+                <div class="access_development_item">東京ソラマチ®の増床</div>
+                <div class="access_development_item">浅草からの回遊性UP</div>
+                <div class="access_development_item">東京東エリア随一の拠点化</div>
+              </div>
+              <figure>
+                <img src="<?php echo getImagePath_r75('location/location_development_map'); ?>" alt="ACCESS INFORMATION" loading="lazy" decoding="async">
+                <small>※出典：「超高層ビル・都市開発研究所」HPより</small>
+              </figure>
+            </div>
+          </div>
+        </div>
+        <div class="area_item m_down">
+          <div class="area_header">
+            <div class="area_header_main">
+              <h3 class="area_ttl_jp">錦糸町</h3>
+              <span class="area_ttl_en">KINSHICHO</span>
+            </div>
+            <div class="area_header_line_bottom"></div>
+            <p class="area_subtitle">
+              商業とビジネスで賑わう<br class="_sp">東京七大副都心。
+            </p>
+          </div>
+          <div class="area_content area_content--kinshicho">
+            <div class="area_facilities_top">
+                            <div class="area_termina_wrap">
+                <div class="area_facility_item area_facility_item--termina m_op m_op_d3">
+                  <figure class="area_facility_img">
+                    <img src="<?php echo getImagePath_r75('/location/kinshicho_termina'); ?>" alt="錦糸町テルミナ" loading="lazy" decoding="async">
+                    <p class="area_facility_label">錦糸町テルミナ</p>
+                  </figure>
+                </div>
+                <div class="area_intro m_op m_op_d4">
+                  <h3 class="area_intro_ttl">多くのショッピング施設が集結。</h3>
+                  <p class="area_intro_desc">100店舗以上のショップが集う錦糸町テルミナをはじめ、シネマコンプレックスもあるアルカキット錦糸町、バリエーション豊かな専門店が並ぶ錦糸町PARCOなどのほか、オフィスビルが林立し賑わいの都市エリアを形成しています。</p>
+                </div>
+              </div>
+
+              <div class="area_facilities_bottom_row">
+                <div class="area_facility_item area_facility_item--simple m_op m_op_d1">
+                  <figure class="area_facility_img">
+                    <img src="<?php echo getImagePath_r75('/location/kinshicho_parco'); ?>" alt="錦糸町PARCO" loading="lazy" decoding="async">
+                    <p class="area_facility_label">錦糸町PARCO</p>
+                  </figure>
+                </div>
+                <div class="area_facility_item area_facility_item--simple m_op m_op_d2">
+                  <figure class="area_facility_img">
+                    <img src="<?php echo getImagePath_r75('/location/kinshicho_arcakit'); ?>" alt="アルカキット錦糸町" loading="lazy" decoding="async">
+                    <p class="area_facility_label">アルカキット錦糸町</p>
+                  </figure>
+                </div>
+              </div>
+            </div>
+            <div class="area_facilities_bottom">
+              <div class="area_facility_item area_facility_item--with_desc m_op m_op_d1">
+                <figure class="area_facility_img">
+                  <img src="<?php echo getImagePath_r75('/location/kinshicho_olinas'); ?>" alt="オリナス錦糸町" loading="lazy" decoding="async">
+                  <p class="area_facility_label">オリナス錦糸町</p>
+                </figure>
+                <h4 class="area_facility_ttl">オリナス錦糸町</h4>
+                <p class="area_facility_desc">約100店舗のショップ&レストラン、シネマコンプレックスからなる商業施設、錦糸町のランドマークの一つとなっています。</p>
+              </div>
+              <div class="area_facility_item area_facility_item--with_desc m_op m_op_d2">
+                <figure class="area_facility_img">
+                  <img src="<?php echo getImagePath_r75('/location/kinshicho_marui'); ?>" alt="錦糸町マルイ" loading="lazy" decoding="async">
+                  <p class="area_facility_label">錦糸町マルイ</p>
+                </figure>
+                <h4 class="area_facility_ttl">錦糸町マルイ</h4>
+                <p class="area_facility_desc">生鮮食品からファッション、日用雑貨などが揃い、上層階にはスポーツジムやイベント会場、フットサル場などがある百貨店です。</p>
+              </div>
+              <div class="area_facility_item area_facility_item--with_desc m_op m_op_d3">
+                <figure class="area_facility_img">
+                  <img src="<?php echo getImagePath_r75('/location/kinshicho_plaza'); ?>" alt="錦糸町プラザビル" loading="lazy" decoding="async">
+                  <p class="area_facility_label">錦糸町プラザビル</p>
+                </figure>
+                <h4 class="area_facility_ttl">錦糸町プラザビル</h4>
+                <p class="area_facility_desc">錦糸町駅徒歩1分にある飲食店ビル、中華や居酒屋・寿司・焼き肉・ラーメン・蕎麦など個性豊かなグルメが揃っています。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
   <section class="development_wrap">
       <div class="development_ttl_wrap">
         <div class="development_ttl m_down">
@@ -536,7 +573,7 @@ include(dirname(__FILE__) . '/inc/head.php');
         <figure class="m_op shopping_small_img">
           <img src="<?php echo getImagePath_r75('/location/shopping_spot_small_img3'); ?>" alt="ハナマサ 石葉横丁" loading="lazy" decoding="async">
         </figure>
-        <p class="com-txt">バトリア吾妻橋店<br>徒歩9分 (約680m)</p>
+        <p class="com-txt">パトリア吾妻橋店<br>徒歩9分 (約680m)</p>
       </div>
       <div class="development_box_small m_down">
         <figure class="m_op shopping_small_img">
@@ -547,68 +584,24 @@ include(dirname(__FILE__) . '/inc/head.php');
     </div>
   </section>
 
-    <section class="access_development">
-      <div class="access_development_container">
-        <div class="access_development_content">
-          <div class="access_development_wrap">
-            <div class="access_development_left">
-              <div class="m_down m_down_on">
-                <figure>
-                  <img src="<?php echo getImagePath_r75('location/location_development_ttl'); ?>" alt="ACCESS INFORMATION" loading="lazy" decoding="async">
-                </figure>
-              </div>
-
-              <h2 class="access_development_ttl com-ttl m_down m_down_on">
-                東武鉄道が主体となり<br>
-                東京スカイツリー®周辺で再開発事業
-              </h2>
-              <p class="access_development_txt com-txt m_op m_op_on">
-                東武鉄道が、東京スカイツリー®周辺において社有地を活用した再開発事業を検討しています。<br>
-                高架下空間を活用した開発や、東京ソラマチの増床も視野に入れており、2030年代半ばの完成を目指して事業の検討が進められています。
-              </p>
-            </div>
-            <div class="access_development_right">
-              <figure class="access_development_img m_op m_op_on">
-                <img src="<?php echo getImagePath_r75('location/location_development_img'); ?>" alt="再開発事業イメージ" loading="lazy" decoding="async">
-              </figure>
-            </div>
-          </div>
-        </div>
-        <div class="access_development_map m_op">
-          <div class="access_development_list m_op m_op_on">
-            <div class="access_development_item">高架下空間の活用</div>
-            <div class="access_development_item">東京ソラマチ®の増床</div>
-            <div class="access_development_item">浅草からの回遊性UP</div>
-            <div class="access_development_item">東京東エリア随一の拠点化</div>
-          </div>
-          <figure>
-            <img src="<?php echo getImagePath_r75('location/location_development_map'); ?>" alt="ACCESS INFORMATION" loading="lazy" decoding="async">
-          </figure>
-        </div>
-      </div>
-    </section>
 
   <section class="shopping_list">
-<div class="shopping_fireworks_wrap">
-  <div class="shopping_fireworks_texts m_down">
-    <p class="com-ttl">夏の夜空を彩る花火大会を特等席で楽しむ。</p>
-    <p class="com-lead">隅田川花火大会</p>
-    <p class="com-txt shopping_fireworks_txt">
-      江戸時代に大飢饉と疫病が流行し、幕府はその慰霊と悪病退散を祈る水神祭をおこない、
-      その際に周辺の料理屋などが花火を上げたことが起源とされる、歴史ある花火大会です。
-      市街地のそばで開催されるため道路上から観覧することもでき、毎年の夏には、大迫力の花火を身近に満喫できます。
-    </p>
-  </div>
-</div>
-    <div class="com-content facility_list_wrap">
-      <div class="facility_location_map">
-        <figure>
-          <img src="<?php echo getImagePath_r75('/location/facility_map'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
-        </figure>
+    <div class="shopping_fireworks_wrap">
+      <div class="shopping_fireworks_texts m_down">
+        <p class="com-ttl">夏の夜空を彩る花火大会を特等席で楽しむ。</p>
+        <p class="com-lead">隅田川花火大会</p>
+        <p class="com-txt shopping_fireworks_txt">
+          江戸時代に大飢饉と疫病が流行し、幕府はその慰霊と悪病退散を祈る水神祭をおこない、
+          その際に周辺の料理屋などが花火を上げたことが起源とされる、歴史ある花火大会です。
+          市街地のそばで開催されるため道路上から観覧することもでき、毎年の夏には、大迫力の花火を身近に満喫できます。
+        </p>
       </div>
-        <div class="facility_list_ttl">
+    </div>
+    <div class="com-content facility_list_wrap">
+      <div class="facility_list_wrap_inner">
+        <div class="facility_location_map">
           <figure>
-            <img src="<?php echo getImagePath_r75('/location/facility_list_ttl'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r75('/location/facility_map'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
           </figure>
         </div>
         <div class="facility_list_items">
@@ -627,6 +620,7 @@ include(dirname(__FILE__) . '/inc/head.php');
             <p class="com-txt">様々な手続きを済ませられる区役所も、徒歩圏にあります。第2・4日曜日にも窓口で受付しており便利です。</p>
           </div>
         </div>
+      </div>
       <div class="facility_sections_ttl"> 
         <figure>
           <img src="<?php echo getImagePath_r75('/location/facility_sections_ttl'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">

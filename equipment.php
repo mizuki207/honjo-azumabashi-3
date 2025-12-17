@@ -121,39 +121,67 @@ include(dirname(__FILE__) . '/inc/head.php');
 				</ul>
 			</div>
 
-			<div class="ttl_box m_op">
-				<p>SANITARY & LAVATORY</p>
+		<div class="facisani-section m_down m_down_on">
+			<div class="equip_twin">
+				<div class="equip_box">
+					<div class="ttl_box m_down m_down_on">
+						<h3>SANITARY</h3>
+					</div>
+					<div class="equip_list">
+						<ul class="sani">
+							<li class="left-column --sanitary m_left m_left_on">
+								<figure>
+										<img src="<?php echo getImagePath_r75('equipment/1r/sani_01'); ?>" alt="洗面所" loading="lazy" decoding="async">
+								</figure>
+							</li>
+							<li class="right-top m_op m_op_d1 m_op_on">
+								<figure><img src="<?php echo getImagePath_r75('equipment/1r/sanitary_02'); ?>" alt="シングルレバー混合水栓" loading="lazy" decoding="async"></figure>
+								<p class="name">シングルレバー混合水栓</p>
+								<p class="txt">上下左右に動かすだけで水量や温度を調節できます。</p>
+							</li>
+							<li class="right-bottom m_op m_op_d2 m_op_on">
+								<figure>
+									<img src="<?php echo getImagePath_r75('equipment/1r/sani_03'); ?>" alt="洗面ボウル" loading="lazy" decoding="async">
+								</figure>
+								<p class="name">洗面ボウル</p>
+								<p class="txt font_ls0">広くて使いやすいボウル一体タイプの洗面ボウルを採用しました。</p>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="equip_box">
+					<div class="ttl_box m_down m_down_on">
+						<h3>LAVATORY</h3>
+					</div>
+					<div class="equip_list">
+						<ul class="sani">
+							<li class="left-column --toilet m_left m_left_on">
+								<figure>
+										<img src="<?php echo getImagePath_r75('equipment/1r/sani_02'); ?>" alt="温水洗浄機能付暖房便座" loading="lazy" decoding="async">
+								</figure>
+								<div class="toilet_text-box _style768">
+									<p class="name">温水洗浄機能付<br class="_pc">暖房便座</p>
+									<p class="txt font_ls0">衛生的に使える温水洗浄機能付暖房便座を採用しました。</p>
+								</div>
+							</li>
+							<li class="right-top --toilet-split m_op m_op_d1 m_op_on">
+								<div>
+									<figure>
+										<img src="<?php echo getImagePath_r75('equipment/1r/sani_05'); ?>" alt="吊戸棚" loading="lazy" decoding="async">
+									</figure>
+									<p class="name">吊戸棚</p>
+									<p class="txt font_ls0">上部に収納スペースとして吊戸棚を設置しました。</p>
+								</div>
+								<div class="toilet_text-box _style1000">
+									<p class="name">温水洗浄機能付<br class="_pc">暖房便座</p>
+									<p class="txt font_ls0">衛生的に使える温水洗浄機能付暖房便座を採用しました。</p>
+								</div>
+							</li>
+						</ul>
+					</div>
+				</div>
 			</div>
-			<div class="equip_list">
-				<ul class="sani">
-					<li class="w47 m_op m_op_d1">
-						<figure><img src="<?php echo getImagePath_r75('equipment/1r/sani_01'); ?>" alt="サニタリー" loading="lazy" decoding="async" /></figure>
-					</li>
-
-					<li class="w47 sp_w47 toilet m_op m_op_d2">
-						<figure><img src="<?php echo getImagePath_r75('equipment/1r/sani_02'); ?>" alt="温水洗浄機能付暖房便座" loading="lazy" decoding="async" /></figure>
-						<p class="name">温水洗浄機能付<br class="_sp">暖房便座</p>
-						<p class="txt">衛生的に使える温水洗浄機能付暖房便座を採用しました。</p>
-					</li>
-					<li class="w29 sp_w47 m_op m_op_d4">
-						<figure><img src="<?php echo getImagePath_r75('equipment/1r/sani_04'); ?>" alt="シングルレバー混合水栓" loading="lazy" decoding="async" /></figure>
-						<p class="name">シングルレバー<br class="_sp">混合水栓</p>
-						<p class="txt font_ls0">上下左右に動かすだけで、水量や温度の調節ができます。</p>
-					</li>
-					<li class="w29 sp_w47 m_op m_op_d3">
-						<figure>
-							<img src="<?php echo getImagePath_r75('equipment/1r/sani_03'); ?>" alt="洗面ボウル" loading="lazy" decoding="async" />
-						</figure>
-						<p class="name">洗面ボウル</p>
-						<p class="txt font_ls0">広くて使いやすいボウル一体タイプの洗面ボウルを採用しました。</p>
-					</li>
-					<li class="w29 sp_w47 m_op m_op_d5">
-						<figure><img src="<?php echo getImagePath_r75('equipment/1r/sani_05'); ?>" alt="吊戸棚" loading="lazy" decoding="async" /></figure>
-						<p class="name font_ls0">吊戸棚</p>
-						<p class="txt font_ls0">上部に収納スペースとして固定棚を設置しました。</p>
-					</li>
-				</ul>
-			</div>
+		</div>
 		</div>
 	</section>
 
@@ -263,39 +291,67 @@ include(dirname(__FILE__) . '/inc/head.php');
 				</ul>
 			</div>
 
-			<div class="ttl_box m_op">
-				<p>SANITARY & LAVATORY</p>
+		<div class="facisani-section m_down m_down_on">
+			<div class="equip_twin">
+				<div class="equip_box">
+					<div class="ttl_box m_down m_down_on">
+						<h3>SANITARY</h3>
+					</div>
+					<div class="equip_list">
+						<ul class="sani">
+							<li class="left-column --sanitary m_left m_left_on">
+								<figure>
+										<img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_sani_01'); ?>" alt="洗面所" loading="lazy" decoding="async">
+								</figure>
+							</li>
+							<li class="right-top m_op m_op_d1 m_op_on">
+								<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_sani_04'); ?>" alt="シングルレバー混合水栓" loading="lazy" decoding="async"></figure>
+								<p class="name">シングルレバー混合水栓</p>
+								<p class="txt">上下左右に動かすだけで水量や温度の調節ができます。</p>
+							</li>
+							<li class="right-bottom m_op m_op_d2 m_op_on">
+								<figure>
+									<img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_sani_03'); ?>" alt="洗面ボウル" loading="lazy" decoding="async">
+								</figure>
+								<p class="name">洗面ボウル</p>
+								<p class="txt">モダンな印象を与えるオンボードタイプの洗面ボウル。お手入れのしやすさも魅力です。</p>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="equip_box">
+					<div class="ttl_box m_down m_down_on">
+						<h3>LAVATORY</h3>
+					</div>
+					<div class="equip_list">
+						<ul class="sani">
+							<li class="left-column --toilet m_left m_left_on">
+								<figure>
+										<img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_sani_02'); ?>" alt="温水洗浄機能付暖房便座" loading="lazy" decoding="async">
+								</figure>
+								<div class="toilet_text-box _style768">
+									<p class="name">温水洗浄機能付<br class="_pc">暖房便座</p>
+									<p class="txt font_ls0">衛生的に使える温水洗浄機能付暖房便座を採用しました。</p>
+								</div>
+							</li>
+							<li class="right-top --toilet-split m_op m_op_d1 m_op_on">
+								<div>
+									<figure>
+										<img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_sani_05'); ?>" alt="吊戸棚" loading="lazy" decoding="async">
+									</figure>
+									<p class="name">吊戸棚</p>
+									<p class="txt font_ls0">上部に収納スペースとして吊戸棚を設置しました。</p>
+								</div>
+								<div class="toilet_text-box _style1000">
+									<p class="name">温水洗浄機能付<br class="_pc">暖房便座</p>
+									<p class="txt font_ls0">衛生的に使える温水洗浄機能付暖房便座を採用しました。</p>
+								</div>
+							</li>
+						</ul>
+					</div>
+				</div>
 			</div>
-			<div class="equip_list">
-				<ul class="sani">
-					<li class="w47 m_op m_op_d1">
-						<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_sani_01'); ?>" alt="サニタリー" loading="lazy" decoding="async" /></figure>
-					</li>
-
-					<li class="w47 sp_w47 toilet m_op m_op_d2">
-						<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_sani_02'); ?>" alt="温水洗浄機能付暖房便座" loading="lazy" decoding="async" /></figure>
-						<p class="name">温水洗浄機能付<br class="_sp">暖房便座</p>
-						<p class="txt">衛生的に使える温水洗浄機能付暖房便座を採用しました。</p>
-					</li>
-					<li class="w29 sp_w47 m_op m_op_d4">
-						<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_sani_04'); ?>" alt="シングルレバー混合水栓" loading="lazy" decoding="async" /></figure>
-						<p class="name">シングルレバー<br class="_sp">混合水栓</p>
-						<p class="txt font_ls0">上下左右に動かすだけで、水量や温度の調節ができます。</p>
-					</li>
-					<li class="w34 sp_w47 ldk_sani_03 m_op m_op_d3">
-						<figure>
-							<img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_sani_03'); ?>" alt="洗面ボウル" loading="lazy" decoding="async" />
-						</figure>
-						<p class="name">洗面ボウル</p>
-						<p class="txt">モダンな印象を与えるオンボードタイプの洗面ボウル。お手入れのしやすさも魅力です。</p>
-					</li>
-					<li class="w31 sp_w47 m_op m_op_d5">
-						<figure><img src="<?php echo getImagePath_r75('equipment/2ldk/ldk_sani_05'); ?>" alt="吊戸棚" loading="lazy" decoding="async" /></figure>
-						<p class="name font_ls0">吊戸棚</p>
-						<p class="txt font_ls0">上部に収納スペースとして固定棚を設置しました。</p>
-					</li>
-				</ul>
-			</div>
+		</div>
 		</div>
 	</section>
 

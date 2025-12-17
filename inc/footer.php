@@ -3,7 +3,6 @@
 <?php endif; ?>
 
 <?php
-// 重複防止：fbtn_wrapが既に出力されていないかチェック
 if (!isset($GLOBALS['fbtn_wrap_rendered'])) {
   $GLOBALS['fbtn_wrap_rendered'] = true;
 ?>
@@ -32,19 +31,22 @@ if (!isset($GLOBALS['fbtn_wrap_rendered'])) {
   </div>
 </div>
 
-<?php if (isset($note) && !empty($note)): ?>
-<div class="footer_com-note">
-  <div class="com-content">
-    <p class="com-note"><?php echo nl2br(h($note)); ?></p>
+  <?php if (isset($note) && !empty($note)): ?>
+  <div class="footer_com-note">
+    <div class="com-content">
+      <p class="com-note"><?php echo nl2br(h($note)); ?></p>
+    </div>
   </div>
-</div>
-<?php else: ?>
-<div class="footer_com-note is-hidden">
-  <div class="com-content">
-    <p class="com-note">※情報は2025年3月現在のものです。</p>
+  <?php else: ?>
+  <div class="footer_com-note is-hidden">
+    <div class="com-content">
+      <?php foreach ($note_lines as $value) : ?>
+        <?php if ($value === '') continue; ?>
+        <p class="com-note"><?php echo h($value); ?></p>
+      <?php endforeach; ?>
+    </div>
   </div>
-</div>
-<?php endif; ?>
+  <?php endif; ?>
 
 <div class="footer_link">
   <ul class="com-content">

@@ -62,7 +62,7 @@
   // facade section
   // ============================================
   .facade {
-    background: linear-gradient(135deg, $color2 0%, $color4 50%);
+    background: linear-gradient(135deg, #001d29 21%, #365a6a 67%);
     position: relative;
     overflow: hidden;
     @media screen and (max-width: $media_sp) {
@@ -78,6 +78,7 @@
       padding: 5vw 0 0;
 
       @media screen and (min-width: $media_pc) {
+        padding: 0;
         display: flex;
         align-items: center;
       }
@@ -187,7 +188,8 @@
       @media screen and (min-width: $media_pc) {
         position: absolute;
         z-index: 10;
-        bottom: 10%;
+        top: 50%;
+        transform: translateY(-50%);
         right: 0;
         max-width: 740px;
         text-align: left;
@@ -286,11 +288,32 @@
       }
     }
   }
-
   // ============================================
   // approach section
   // ============================================
   .approach {
+    background-color: #001d29c2;
+    .approach_ttl_wrap {
+      padding: 64px 0 48px;
+      background-color: #001d29;
+      h3 {
+        font-size: 32px;
+        letter-spacing: 0.2em;
+        text-align: center;
+        margin-bottom: 24px;
+        color: #fff;
+        @media screen and (max-width: $media_sp) {
+          font-size: 20px;
+          text-align: center;
+          margin-bottom: 20px;
+        }
+      }
+    }
+  }
+  // ============================================
+  // approach section
+  // ============================================
+  .material {
     .com-content {
       color: $color8;
       position: relative;

@@ -26,9 +26,6 @@ include(dirname(__FILE__) . '/inc/head.php');
   </section>
   <section class="facade">
     <div class="facade_content">
-      <figure class="img_facade_style m_op">
-        <img src="<?php echo design_img('design/facade_style'); ?>" alt="外観完成予想CG" loading="lazy" decoding="async">
-      </figure>
       <figure class="img_facade m_op m_op_on">
         <img src="<?php echo design_img('design/facade_building'); ?>" alt="外観完成予想CG" loading="lazy" decoding="async">
         <figcaption class="com-cap">外観完成予想CG</figcaption>
@@ -52,6 +49,14 @@ include(dirname(__FILE__) . '/inc/head.php');
     </div>
   </section>
   <section class="approach">
+    <div class="approach_ttl_wrap">
+      <h3>APPROACH</h3>
+    </div>
+    <figure class="img_facade_style m_op">
+      <img src="<?php echo design_img('design/facade_style'); ?>" alt="外観完成予想CG" loading="lazy" decoding="async">
+    </figure>
+  </section>
+  <section class="material">
     <div class="material m_op">
       <h2 class="com-ttl m_down">
         <figure>
