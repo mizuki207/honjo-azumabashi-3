@@ -14,14 +14,14 @@ include(dirname(__FILE__) . '/inc/head.php');
 
   <section class="main com-main">
     <figure class="main_img m_op">
-      <img src="<?php echo getImagePath_r75('/location/location_fv'); ?>" alt="LOCATION" decoding="async">
+      <img src="<?php echo getImagePath_r76('/location/location_fv'); ?>" alt="LOCATION" decoding="async">
     </figure>
     <h1 class="com-main_txt m_op">LOCATION</h1>
   </section>
   <div class="location_header-ttl">
     <figure class="surrounding_ttl_cursive m_down">
       <div class="surrounding_ttl_cursive_img">
-        <img src="<?php echo getImagePath_r75('/location/surrounding_ttl'); ?>" alt="Front of Future" loading="lazy" decoding="async">
+        <img src="<?php echo getImagePath_r76('/location/surrounding_ttl'); ?>" alt="Front of Future" loading="lazy" decoding="async">
       </div>
     </figure>
     <h2 class="surrounding_lead m_down">
@@ -38,29 +38,29 @@ include(dirname(__FILE__) . '/inc/head.php');
       <div class="development_map_wrap m_down">
         <div class="development_photos">
           <figure class="development_photo_item m_op m_op_d1">
-            <img src="<?php echo getImagePath_r75('/location/development_photo1'); ?>" alt="上野恩賜公園" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/development_photo1'); ?>" alt="上野恩賜公園" loading="lazy" decoding="async">
             <p class="development_photo_label">上野恩賜公園</p>
           </figure>
           <figure class="development_photo_item m_op m_op_d2">
-            <img src="<?php echo getImagePath_r75('/location/development_photo2'); ?>" alt="アキバ・トリム" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/development_photo2'); ?>" alt="アキバ・トリム" loading="lazy" decoding="async">
             <p class="development_photo_label">アキバ・トリム</p>
           </figure>
           <figure class="development_photo_item m_op m_op_d3">
-            <img src="<?php echo getImagePath_r75('/location/development_photo3'); ?>" alt="コレド室町" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/development_photo3'); ?>" alt="コレド室町" loading="lazy" decoding="async">
             <p class="development_photo_label">コレド室町</p>
           </figure>
           <figure class="development_photo_item m_op m_op_d4">
-            <img src="<?php echo getImagePath_r75('/location/development_photo4'); ?>" alt="日本橋髙島屋" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/development_photo4'); ?>" alt="日本橋髙島屋" loading="lazy" decoding="async">
             <p class="development_photo_label">日本橋髙島屋</p>
           </figure>
           <figure class="development_photo_item m_op m_op_d5">
-            <img src="<?php echo getImagePath_r75('/location/development_photo5'); ?>" alt="ワテラス" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/development_photo5'); ?>" alt="ワテラス" loading="lazy" decoding="async">
             <p class="development_photo_label">ワテラス</p>
           </figure>
         </div>
         <div class="development_map">
           <figure>
-            <img src="<?php echo getImagePath_r75('/location/development_map'); ?>" alt="立石エリア周辺の再開発マップ" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/development_map'); ?>" alt="立石エリア周辺の再開発マップ" loading="lazy" decoding="async">
           </figure>
         </div>
       </div>
@@ -68,7 +68,7 @@ include(dirname(__FILE__) . '/inc/head.php');
         <div class="nihonbashi_header m_down">
           <div class="nihonbashi_header_line"></div>
           <figure class="nihonbashi_header_ttl">
-            <img src="<?php echo getImagePath_r75('/location/nihonbashi_header_ttl'); ?>" alt="再開発でさらなる変革が進む中枢エリア" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/nihonbashi_header_ttl'); ?>" alt="再開発でさらなる変革が進む中枢エリア" loading="lazy" decoding="async">
           </figure>
           <p class="nihonbashi_header_desc m_down">都心中枢の再開発事業</p>
         </div>
@@ -76,7 +76,7 @@ include(dirname(__FILE__) . '/inc/head.php');
         <div class="nihonbashi_item m_down --fullwidth --vertical">
           <div class="nihonbashi_content_wrap">
             <figure class="nihonbashi_img_main nihonbashi_img_main--torch m_left m_left_on">
-              <p><img src="<?php echo getImagePath_r75('/location/tokyo_torch'); ?>" alt="TOKYO TORCH 完成予想図" loading="lazy" decoding="async"></p>
+              <p><img src="<?php echo getImagePath_r76('/location/tokyo_torch'); ?>" alt="TOKYO TORCH 完成予想図" loading="lazy" decoding="async"></p>
               <span class="nihonbashi_img_label">A</span>
             </figure>
             <div class="nihonbashi_text_block m_right m_right_on">
@@ -101,7 +101,7 @@ include(dirname(__FILE__) . '/inc/head.php');
           <div class="nihonbashi_item m_down --twocolumn --tower">
             <div class="nihonbashi_content_wrap">
               <figure class="nihonbashi_img_main nihonbashi_img_main--equal-height nihonbashi_img_main--tower m_left m_left_on">
-                <p><img src="<?php echo getImagePath_r75('/location/tofrom_vaesu_tower'); ?>" alt="八重洲一丁目北地区第一種市街地再開発事業 完成予想図" loading="lazy" decoding="async"></p>
+                <p><img src="<?php echo getImagePath_r76('/location/tofrom_vaesu_tower'); ?>" alt="八重洲一丁目北地区第一種市街地再開発事業 完成予想図" loading="lazy" decoding="async"></p>
                 <span class="nihonbashi_img_label">B</span>
               </figure>
               <div class="nihonbashi_text_block m_right m_right_on">
@@ -121,7 +121,7 @@ include(dirname(__FILE__) . '/inc/head.php');
           <div class="nihonbashi_item m_down --twocolumn --front">
             <div class="nihonbashi_content_wrap">
               <figure class="nihonbashi_img_main nihonbashi_img_main--equal-height nihonbashi_img_main--front m_left m_left_on">
-                <p><img src="<?php echo getImagePath_r75('/location/tofrom_yaesu_the_front'); ?>" alt="TOFROM YAESU 完成予想図" loading="lazy" decoding="async"></p>
+                <p><img src="<?php echo getImagePath_r76('/location/tofrom_yaesu_the_front'); ?>" alt="TOFROM YAESU 完成予想図" loading="lazy" decoding="async"></p>
                 <span class="nihonbashi_img_label">C</span>
               </figure>
               <div class="nihonbashi_text_block m_right m_right_on">
@@ -143,7 +143,7 @@ include(dirname(__FILE__) . '/inc/head.php');
           <div class="nihonbashi_content_wrap">
             <div class="nihonbashi_img_side m_left m_left_on">
               <figure class="nihonbashi_img_main">
-                <p><img src="<?php echo getImagePath_r75('/location/nihonbashi_river_walk'); ?>" alt="八重洲二丁目中地区第一種市街地再開発事業 完成予想図" loading="lazy" decoding="async"></p>
+                <p><img src="<?php echo getImagePath_r76('/location/nihonbashi_river_walk'); ?>" alt="八重洲二丁目中地区第一種市街地再開発事業 完成予想図" loading="lazy" decoding="async"></p>
               </figure>
             </div>
             <div class="nihonbashi_text_block m_right m_right_on">
@@ -163,7 +163,7 @@ include(dirname(__FILE__) . '/inc/head.php');
           <div class="nihonbashi_item m_down --threecolumn">
             <div class="nihonbashi_content_wrap">
               <figure class="nihonbashi_img_main nihonbashi_img_first m_left m_left_on">
-                <img src="<?php echo getImagePath_r75('/location/nihonbashi_img_d'); ?>" alt="日本橋一丁目中地区 第一種市街地再開発事業 完成予想図" loading="lazy" decoding="async">
+                <img src="<?php echo getImagePath_r76('/location/nihonbashi_img_d'); ?>" alt="日本橋一丁目中地区 第一種市街地再開発事業 完成予想図" loading="lazy" decoding="async">
                 <span class="nihonbashi_img_label label_d">D</span>
               </figure>
               <div class="nihonbashi_text_block nihonbashi_text_block_d m_right m_right_on">
@@ -187,7 +187,7 @@ include(dirname(__FILE__) . '/inc/head.php');
           <div class="nihonbashi_item m_down --threecolumn">
             <div class="nihonbashi_content_wrap">
               <figure class="nihonbashi_img_main m_left m_left_on">
-                <img src="<?php echo getImagePath_r75('/location/nihonbashi_img_e'); ?>" alt="八重洲一丁目北地区第一種市街地再開発事業 完成予想図" loading="lazy" decoding="async">
+                <img src="<?php echo getImagePath_r76('/location/nihonbashi_img_e'); ?>" alt="八重洲一丁目北地区第一種市街地再開発事業 完成予想図" loading="lazy" decoding="async">
                 <span class="nihonbashi_img_label label_e">E</span>
               </figure>
               <div class="nihonbashi_text_block m_right m_right_on">
@@ -202,7 +202,7 @@ include(dirname(__FILE__) . '/inc/head.php');
                   </span>
                 </div>
                 <p class="nihonbashi_note">
-                  ※東京建物株式会社ニュースリリース（<time datetime="2024-12-10">2024年12月10日</time>）より
+                  ※出典：東京建物株式会社ニュースリリース（<time datetime="2024-12-10">2024年12月10日</time>）より
                 </p>
               </div>
             </div>
@@ -211,7 +211,7 @@ include(dirname(__FILE__) . '/inc/head.php');
           <div class="nihonbashi_item m_down --threecolumn">
             <div class="nihonbashi_content_wrap">
               <figure class="nihonbashi_img_main nihonbashi_img_last m_left m_left_on">
-                <img src="<?php echo getImagePath_r75('/location/nihonbashi_img_f'); ?>" alt="八重洲二丁目中地区第一種市街地再開発事業 完成予想図" loading="lazy" decoding="async">
+                <img src="<?php echo getImagePath_r76('/location/nihonbashi_img_f'); ?>" alt="八重洲二丁目中地区第一種市街地再開発事業 完成予想図" loading="lazy" decoding="async">
                 <span class="nihonbashi_img_label label_f">F</span>
               </figure>
               <div class="nihonbashi_text_block m_right m_right_on">
@@ -238,7 +238,7 @@ include(dirname(__FILE__) . '/inc/head.php');
         <div class="value_header m_down">
           <div class="value_ttl_wrap">
             <figure>
-              <img src="<?php echo getImagePath_r75('/location/value_ttl_img'); ?>" alt="THE VALUE of KATSUSHIKA WARDデータが示す葛飾区のニーズと価値" loading="lazy" decoding="async">
+              <img src="<?php echo getImagePath_r76('/location/value_ttl_img'); ?>" alt="THE VALUE of KATSUSHIKA WARDデータが示す葛飾区のニーズと価値" loading="lazy" decoding="async">
             </figure>
           </div>
           <p class="value_ttl_jp">墨田区の資産価値を示すデータ</p>
@@ -249,28 +249,28 @@ include(dirname(__FILE__) . '/inc/head.php');
         </div>
         <div class="value_list_ttl m_op">
           <figure>
-            <img src="<?php echo getImagePath_r75('/location/value_list_ttl'); ?>" alt="墨田区の資産価値を示すデータ" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/value_list_ttl'); ?>" alt="墨田区の資産価値を示すデータ" loading="lazy" decoding="async">
           </figure>
           <p>墨田区の資産価値を示すデータ。</p>
         </div>
         <div class="value_list">
           <div class="value_item m_down">
-            <img src="<?php echo getImagePath_r75('/location/location_data01'); ?>" alt="葛飾区の価値データ1" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/location_data01'); ?>" alt="葛飾区の価値データ1" loading="lazy" decoding="async">
           </div>
           <div class="value_item m_down">
-            <img src="<?php echo getImagePath_r75('/location/location_data02'); ?>" alt="葛飾区の価値データ2" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/location_data02'); ?>" alt="葛飾区の価値データ2" loading="lazy" decoding="async">
           </div>
           <div class="value_item m_down">
-            <img src="<?php echo getImagePath_r75('/location/location_data03'); ?>" alt="葛飾区の価値データ3" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/location_data03'); ?>" alt="葛飾区の価値データ3" loading="lazy" decoding="async">
           </div>
           <div class="value_item m_down">
-            <img src="<?php echo getImagePath_r75('/location/location_data04'); ?>" alt="葛飾区の価値データ1" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/location_data04'); ?>" alt="葛飾区の価値データ1" loading="lazy" decoding="async">
           </div>
           <div class="value_item m_down">
-            <img src="<?php echo getImagePath_r75('/location/location_data05'); ?>" alt="葛飾区の価値データ2" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/location_data05'); ?>" alt="葛飾区の価値データ2" loading="lazy" decoding="async">
           </div>
           <div class="value_item m_down">
-            <img src="<?php echo getImagePath_r75('/location/location_data06'); ?>" alt="葛飾区の価値データ3" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/location_data06'); ?>" alt="葛飾区の価値データ3" loading="lazy" decoding="async">
           </div>
         </div>
       </div>
@@ -279,7 +279,7 @@ include(dirname(__FILE__) . '/inc/head.php');
       <div class="university_header m_down">
         <div class="university_ttl">
           <figure>
-            <img src="<?php echo getImagePath_r75('/location/university_ttl'); ?>" alt="UNIVERSITY" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/university_ttl'); ?>" alt="UNIVERSITY" loading="lazy" decoding="async">
           </figure>
         </div>
         <h3 class="university_desc">大学生による賃貸ニーズにも<br class="_sp">期待高まる立地。</h3>
@@ -287,7 +287,7 @@ include(dirname(__FILE__) . '/inc/head.php');
       <div class="university_list">
         <div class="university_item m_op m_op_d1">
           <figure class="university_img">
-            <img src="<?php echo getImagePath_r75('/location/university_img1'); ?>" alt="イノベーション専門学" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/university_img1'); ?>" alt="イノベーション専門学" loading="lazy" decoding="async">
           </figure>
           <p class="university_caption">
             iU情報経営イノベーション専門職大学<br>
@@ -296,13 +296,13 @@ include(dirname(__FILE__) . '/inc/head.php');
         </div>
         <div class="university_item m_op m_op_d2">
           <figure class="university_img">
-            <img src="<?php echo getImagePath_r75('/location/university_img2'); ?>" alt="千葉大学やライトキャンパス" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/university_img2'); ?>" alt="千葉大学やライトキャンパス" loading="lazy" decoding="async">
           </figure>
           <p class="university_caption">千葉大学墨田サテライトキャンパス<br>（約2,270m）</p>
         </div>
         <div class="university_item m_op m_op_d3">
           <figure class="university_img">
-            <img src="<?php echo getImagePath_r75('/location/university_img3'); ?>" alt="千葉工業大学スカイフリータウンキャンバス" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/university_img3'); ?>" alt="千葉工業大学スカイフリータウンキャンバス" loading="lazy" decoding="async">
           </figure>
           <p class="university_caption">千葉工業大学東京スカイツリータウン® キャンパス<br>（約1,090m）</p>
         </div>
@@ -320,10 +320,10 @@ include(dirname(__FILE__) . '/inc/head.php');
           </div>
           <div class="area_img_set">
             <figure class="area_img_set_item">
-              <img src="<?php echo getImagePath_r75('/location/oshiage_img1'); ?>" alt="押上エリアの風景" loading="lazy" decoding="async">
+              <img src="<?php echo getImagePath_r76('/location/oshiage_img1'); ?>" alt="押上エリアの風景" loading="lazy" decoding="async">
             </figure>
             <figure class="area_img_set_item">
-              <img src="<?php echo getImagePath_r75('/location/oshiage_img2'); ?>" alt="押上エリアの風景" loading="lazy" decoding="async">
+              <img src="<?php echo getImagePath_r76('/location/oshiage_img2'); ?>" alt="押上エリアの風景" loading="lazy" decoding="async">
             </figure>
           </div>
           <div class="area_lead_text">
@@ -332,7 +332,7 @@ include(dirname(__FILE__) . '/inc/head.php');
           <div class="area_attractions">
             <div class="area_attraction_item m_op m_op_d1">
               <figure class="area_attraction_img">
-                <img class="area_attraction_img_set" src="<?php echo getImagePath_r75('/location/tokyo_soramachi'); ?>" alt="東京ソラマチ" loading="lazy" decoding="async">
+                <img class="area_attraction_img_set" src="<?php echo getImagePath_r76('/location/tokyo_soramachi'); ?>" alt="東京ソラマチ" loading="lazy" decoding="async">
               </figure>
               <h4 class="area_attraction_ttl">東京ソラマチ</h4>
               <p class="area_attraction_desc">
@@ -341,14 +341,14 @@ include(dirname(__FILE__) . '/inc/head.php');
             </div>
             <div class="area_attraction_item m_op m_op_d2">
               <figure class="area_attraction_img">
-                <img src="<?php echo getImagePath_r75('/location/oshiage_planetarium'); ?>" alt="コニカミノルタ プラネタリウム・天空" loading="lazy" decoding="async">
+                <img src="<?php echo getImagePath_r76('/location/oshiage_planetarium'); ?>" alt="コニカミノルタ プラネタリウム・天空" loading="lazy" decoding="async">
               </figure>
               <h4 class="area_attraction_ttl">コニカミノルタ プラネタリウム"天空"</h4>
               <p class="area_attraction_desc">幻想的な星空と音楽を組み合わせたエンターテイメントプラネタリウム。癒やしのひとときを満喫できます。</p>
             </div>
             <div class="area_attraction_item m_op m_op_d3">
               <figure class="area_attraction_img">
-                <img src="<?php echo getImagePath_r75('/location/sumida_aquarium'); ?>" alt="すみだ水族館" loading="lazy" decoding="async">
+                <img src="<?php echo getImagePath_r76('/location/sumida_aquarium'); ?>" alt="すみだ水族館" loading="lazy" decoding="async">
               </figure>
               <h4 class="area_attraction_ttl">すみだ水族館</h4>
               <p class="area_attraction_desc">仕事帰りや休日にふらっと立ち寄れる癒やしスポット。季節ごとのイベントや体験プログラムを楽しめます。</p>
@@ -359,7 +359,7 @@ include(dirname(__FILE__) . '/inc/head.php');
             <div class="area_economic_data">
               <div class="area_economic_data_item m_op m_op_d1">
                 <figure>
-                  <img src="<?php echo getImagePath_r75('/location/economic_effect'); ?>" alt="東京スカイツリータウン®がもたらす経済効果のデータ" loading="lazy" decoding="async">
+                  <img src="<?php echo getImagePath_r76('/location/economic_effect'); ?>" alt="東京スカイツリータウン®がもたらす経済効果のデータ" loading="lazy" decoding="async">
                 </figure>
               </div>
               <small class="area_economic_data_note">
@@ -378,7 +378,7 @@ include(dirname(__FILE__) . '/inc/head.php');
                 <div class="access_development_left">
                   <div class="m_down m_down_on">
                     <figure>
-                      <img src="<?php echo getImagePath_r75('location/location_development_ttl'); ?>" alt="ACCESS INFORMATION" loading="lazy" decoding="async">
+                      <img src="<?php echo getImagePath_r76('location/location_development_ttl'); ?>" alt="ACCESS INFORMATION" loading="lazy" decoding="async">
                     </figure>
                   </div>
 
@@ -393,7 +393,7 @@ include(dirname(__FILE__) . '/inc/head.php');
                 </div>
                 <div class="access_development_right">
                   <figure class="access_development_img m_op m_op_on">
-                    <img src="<?php echo getImagePath_r75('location/location_development_img'); ?>" alt="再開発事業イメージ" loading="lazy" decoding="async">
+                    <img src="<?php echo getImagePath_r76('location/location_development_img'); ?>" alt="再開発事業イメージ" loading="lazy" decoding="async">
                   </figure>
                 </div>
               </div>
@@ -406,7 +406,7 @@ include(dirname(__FILE__) . '/inc/head.php');
                 <div class="access_development_item">東京東エリア随一の拠点化</div>
               </div>
               <figure>
-                <img src="<?php echo getImagePath_r75('location/location_development_map'); ?>" alt="ACCESS INFORMATION" loading="lazy" decoding="async">
+                <img src="<?php echo getImagePath_r76('location/location_development_map'); ?>" alt="ACCESS INFORMATION" loading="lazy" decoding="async">
                 <small>※出典：「超高層ビル・都市開発研究所」HPより</small>
               </figure>
             </div>
@@ -428,7 +428,7 @@ include(dirname(__FILE__) . '/inc/head.php');
                             <div class="area_termina_wrap">
                 <div class="area_facility_item area_facility_item--termina m_op m_op_d3">
                   <figure class="area_facility_img">
-                    <img src="<?php echo getImagePath_r75('/location/kinshicho_termina'); ?>" alt="錦糸町テルミナ" loading="lazy" decoding="async">
+                    <img src="<?php echo getImagePath_r76('/location/kinshicho_termina'); ?>" alt="錦糸町テルミナ" loading="lazy" decoding="async">
                     <p class="area_facility_label">錦糸町テルミナ</p>
                   </figure>
                 </div>
@@ -439,16 +439,16 @@ include(dirname(__FILE__) . '/inc/head.php');
               </div>
 
               <div class="area_facilities_bottom_row">
-                <div class="area_facility_item area_facility_item--simple m_op m_op_d1">
-                  <figure class="area_facility_img">
-                    <img src="<?php echo getImagePath_r75('/location/kinshicho_parco'); ?>" alt="錦糸町PARCO" loading="lazy" decoding="async">
-                    <p class="area_facility_label">錦糸町PARCO</p>
-                  </figure>
-                </div>
                 <div class="area_facility_item area_facility_item--simple m_op m_op_d2">
                   <figure class="area_facility_img">
-                    <img src="<?php echo getImagePath_r75('/location/kinshicho_arcakit'); ?>" alt="アルカキット錦糸町" loading="lazy" decoding="async">
+                    <img src="<?php echo getImagePath_r76('/location/kinshicho_arcakit'); ?>" alt="アルカキット錦糸町" loading="lazy" decoding="async">
                     <p class="area_facility_label">アルカキット錦糸町</p>
+                  </figure>
+                </div>
+                <div class="area_facility_item area_facility_item--simple m_op m_op_d1">
+                  <figure class="area_facility_img">
+                    <img src="<?php echo getImagePath_r76('/location/kinshicho_parco'); ?>" alt="錦糸町PARCO" loading="lazy" decoding="async">
+                    <p class="area_facility_label">錦糸町PARCO</p>
                   </figure>
                 </div>
               </div>
@@ -456,7 +456,7 @@ include(dirname(__FILE__) . '/inc/head.php');
             <div class="area_facilities_bottom">
               <div class="area_facility_item area_facility_item--with_desc m_op m_op_d1">
                 <figure class="area_facility_img">
-                  <img src="<?php echo getImagePath_r75('/location/kinshicho_olinas'); ?>" alt="オリナス錦糸町" loading="lazy" decoding="async">
+                  <img src="<?php echo getImagePath_r76('/location/kinshicho_olinas'); ?>" alt="オリナス錦糸町" loading="lazy" decoding="async">
                   <p class="area_facility_label">オリナス錦糸町</p>
                 </figure>
                 <h4 class="area_facility_ttl">オリナス錦糸町</h4>
@@ -464,7 +464,7 @@ include(dirname(__FILE__) . '/inc/head.php');
               </div>
               <div class="area_facility_item area_facility_item--with_desc m_op m_op_d2">
                 <figure class="area_facility_img">
-                  <img src="<?php echo getImagePath_r75('/location/kinshicho_marui'); ?>" alt="錦糸町マルイ" loading="lazy" decoding="async">
+                  <img src="<?php echo getImagePath_r76('/location/kinshicho_marui'); ?>" alt="錦糸町マルイ" loading="lazy" decoding="async">
                   <p class="area_facility_label">錦糸町マルイ</p>
                 </figure>
                 <h4 class="area_facility_ttl">錦糸町マルイ</h4>
@@ -472,7 +472,7 @@ include(dirname(__FILE__) . '/inc/head.php');
               </div>
               <div class="area_facility_item area_facility_item--with_desc m_op m_op_d3">
                 <figure class="area_facility_img">
-                  <img src="<?php echo getImagePath_r75('/location/kinshicho_plaza'); ?>" alt="錦糸町プラザビル" loading="lazy" decoding="async">
+                  <img src="<?php echo getImagePath_r76('/location/kinshicho_plaza'); ?>" alt="錦糸町プラザビル" loading="lazy" decoding="async">
                   <p class="area_facility_label">錦糸町プラザビル</p>
                 </figure>
                 <h4 class="area_facility_ttl">錦糸町プラザビル</h4>
@@ -488,7 +488,7 @@ include(dirname(__FILE__) . '/inc/head.php');
       <div class="development_ttl_wrap">
         <div class="development_ttl m_down">
           <figure>
-            <img src="<?php echo getImagePath_r75('/location/development_ttl'); ?>" alt="SHOPPING SPOT" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/development_ttl'); ?>" alt="SHOPPING SPOT" loading="lazy" decoding="async">
           </figure>
         </div>
         <h2 class="surrounding_lead" style="color: #000;">
@@ -506,7 +506,7 @@ include(dirname(__FILE__) . '/inc/head.php');
     <div class="development_header_wrap">
       <div class="development_header_content m_op">
         <figure>
-          <img src="<?php echo getImagePath_r75('/location/ekimise_ttl'); ?>" alt="EKIMISE" loading="lazy" decoding="async">
+          <img src="<?php echo getImagePath_r76('/location/ekimise_ttl'); ?>" alt="EKIMISE" loading="lazy" decoding="async">
         </figure>
         <p class="com-lead">
           地下1階と1・3〜7階には東武百貨店の松屋浅草があり、2階は東武鉄道「浅草」駅という「仲見世と駅」が融合した複合商業施設。<br>
@@ -517,14 +517,14 @@ include(dirname(__FILE__) . '/inc/head.php');
     <div class="development_list com-content m_down shopping_spot_section" >
       <div class="shopping_spot_left_txts">
         <figure>
-          <img src="<?php echo getImagePath_r75('/location/shopping_spot_left_txt'); ?>" alt="戸越銀座商店街" loading="lazy" decoding="async">
+          <img src="<?php echo getImagePath_r76('/location/shopping_spot_left_txt'); ?>" alt="戸越銀座商店街" loading="lazy" decoding="async">
         </figure>
         <p class="com-lead">個性豊かな商業施設でショッピング。</p>
       </div>
       <div class="development_box_left">
         <div class="development_box first_box m_down">
           <figure class="m_op">
-            <img src="<?php echo getImagePath_r75('/location/shopping_spot_left_img'); ?>" alt="戸越銀座商店街" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/shopping_spot_left_img'); ?>" alt="戸越銀座商店街" loading="lazy" decoding="async">
             <small>新仲見世商店街 <span>徒歩14分（約1,090m）</span></small>
           </figure>
           <div class="shopping_spot_left_txts_box">
@@ -550,7 +550,7 @@ include(dirname(__FILE__) . '/inc/head.php');
       <div class="development_box_right">
         <div class="development_box_right_top">
           <figure class="development_box_large_img m_op">
-            <img src="<?php echo getImagePath_r75('/location/shopping_spot_large_img'); ?>" alt="大型ショッピングモール" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/shopping_spot_large_img'); ?>" alt="大型ショッピングモール" loading="lazy" decoding="async">
             <small>浅草ROX <span>徒歩20分（約1,590m）</span></small>
           </figure>
         </div>
@@ -559,25 +559,25 @@ include(dirname(__FILE__) . '/inc/head.php');
     <div class="development_box_right_bottom">
       <div class="development_box_small m_down">
         <figure class="m_op shopping_small_img">
-          <img src="<?php echo getImagePath_r75('/location/shopping_spot_small_img1'); ?>" alt="まいばすけっと本西1丁目店" loading="lazy" decoding="async">
+          <img src="<?php echo getImagePath_r76('/location/shopping_spot_small_img1'); ?>" alt="まいばすけっと本西1丁目店" loading="lazy" decoding="async">
         </figure>
         <p class="com-txt">まいばすけっと本所3丁目店<br>徒歩3分 (約170m)</p>
       </div>
       <div class="development_box_small m_down">
         <figure class="m_op shopping_small_img">
-          <img src="<?php echo getImagePath_r75('/location/shopping_spot_small_img2'); ?>" alt="どらっぐぱぱす" loading="lazy" decoding="async">
+          <img src="<?php echo getImagePath_r76('/location/shopping_spot_small_img2'); ?>" alt="どらっぐぱぱす" loading="lazy" decoding="async">
         </figure>
         <p class="com-txt">どらっぐぱぱす東駒形店<br>徒歩3分 (約210m)</p>
       </div>
       <div class="development_box_small m_down">
         <figure class="m_op shopping_small_img">
-          <img src="<?php echo getImagePath_r75('/location/shopping_spot_small_img3'); ?>" alt="ハナマサ 石葉横丁" loading="lazy" decoding="async">
+          <img src="<?php echo getImagePath_r76('/location/shopping_spot_small_img3'); ?>" alt="ハナマサ 石葉横丁" loading="lazy" decoding="async">
         </figure>
         <p class="com-txt">パトリア吾妻橋店<br>徒歩9分 (約680m)</p>
       </div>
       <div class="development_box_small m_down">
         <figure class="m_op shopping_small_img">
-          <img src="<?php echo getImagePath_r75('/location/shopping_spot_small_img4'); ?>" alt="セントラルスクエア" loading="lazy" decoding="async">
+          <img src="<?php echo getImagePath_r76('/location/shopping_spot_small_img4'); ?>" alt="セントラルスクエア" loading="lazy" decoding="async">
         </figure>
         <p class="com-txt">セントラルスクエア押上駅前店<br>徒歩16分 (約1,280m)</p>
       </div>
@@ -601,20 +601,20 @@ include(dirname(__FILE__) . '/inc/head.php');
       <div class="facility_list_wrap_inner">
         <div class="facility_location_map">
           <figure>
-            <img src="<?php echo getImagePath_r75('/location/facility_map'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/facility_map'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
           </figure>
         </div>
         <div class="facility_list_items">
           <div class="facility_list_item m_op m_op_d1">
             <figure>
-              <img src="<?php echo getImagePath_r75('/location/facility_list_img1'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
+              <img src="<?php echo getImagePath_r76('/location/facility_list_img1'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
             </figure>
             <h3 class="com-ttl">隅田公園 <span>徒歩8分（約640m）</span></h3>
             <p class="com-txt">約8万㎡もの広い敷地内に水戸徳川邸の池など、遺構を利用した庭園などを備えています。</p>
           </div>
           <div class="facility_list_item m_op m_op_d2">
             <figure>
-              <img src="<?php echo getImagePath_r75('/location/facility_list_img2'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
+              <img src="<?php echo getImagePath_r76('/location/facility_list_img2'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
             </figure>
             <h3 class="com-ttl">墨田区役所<span>徒歩10分（約770m）</span></h3>
             <p class="com-txt">様々な手続きを済ませられる区役所も、徒歩圏にあります。第2・4日曜日にも窓口で受付しており便利です。</p>
@@ -623,33 +623,33 @@ include(dirname(__FILE__) . '/inc/head.php');
       </div>
       <div class="facility_sections_ttl"> 
         <figure>
-          <img src="<?php echo getImagePath_r75('/location/facility_sections_ttl'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
+          <img src="<?php echo getImagePath_r76('/location/facility_sections_ttl'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
         </figure>
       </div>
       <div class="facility_sections">
         <div class="facility_section m_down">
           <figure>
-            <img src="<?php echo getImagePath_r75('/location/facility_item_img1'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/facility_item_img1'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
           </figure>
         </div>
         <div class="facility_section m_down">
           <figure>
-            <img src="<?php echo getImagePath_r75('/location/facility_item_img2'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/facility_item_img2'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
           </figure>
         </div>
         <div class="facility_section m_down">
           <figure>
-            <img src="<?php echo getImagePath_r75('/location/facility_item_img3'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/facility_item_img3'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
           </figure>
         </div>
         <div class="facility_section m_down">
           <figure>
-            <img src="<?php echo getImagePath_r75('/location/facility_item_img4'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/facility_item_img4'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
           </figure>
         </div>
         <div class="facility_section_pc">
           <figure>
-            <img src="<?php echo getImagePath_r75('/location/facility_item_img_pc'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('/location/facility_item_img_pc'); ?>" alt="立石エリア周辺のショッピングマップ" loading="lazy" decoding="async">
           </figure>
         </div>
       </div>

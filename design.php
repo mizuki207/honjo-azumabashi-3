@@ -7,7 +7,7 @@ $og_url = 'design.php';
 // グローバルの画像パス共通関数にラップ
 function design_img($relative)
 {
-  return getImagePath_r75($relative);
+  return getImagePath_r76($relative);
 }
 
 include(dirname(__FILE__) . '/inc/head.php');
@@ -57,10 +57,10 @@ include(dirname(__FILE__) . '/inc/head.php');
     </figure>
   </section>
   <section class="material">
-    <div class="material m_op">
+    <div class="material_inner m_op">
       <h2 class="com-ttl m_down">
         <figure>
-          <img src="<?php echo getImagePath_r75('design/material_ttl'); ?>" alt="質感・表情にこだわったマテリアル" loading="lazy" decoding="async">
+          <img src="<?php echo getImagePath_r76('design/material_ttl'); ?>" alt="質感・表情にこだわったマテリアル" loading="lazy" decoding="async">
         </figure>
       </h2>
       <div class="t_center m_down">

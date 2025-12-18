@@ -14,7 +14,7 @@ include(dirname(__FILE__) . '/inc/head.php');
 
   <section class="main com-main">
     <figure class="main_img m_op">
-      <img src="<?php echo getImagePath_r75('/outline/main_img'); ?>" alt="物件概要" decoding="async">
+      <img src="<?php echo getImagePath_r76('/outline/main_img'); ?>" alt="物件概要" decoding="async">
       <figcaption class="com-cap black">image photo
       </figcaption>
     </figure>

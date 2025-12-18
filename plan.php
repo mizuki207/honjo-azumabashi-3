@@ -12,7 +12,7 @@ include(dirname(__FILE__) . '/inc/head.php');
 
   <section class="main com-main">
     <figure class="main_img m_op">
-      <img src="<?php echo getImagePath_r75('plan/plan_fv'); ?>" alt="PLAN" decoding="async">
+      <img src="<?php echo getImagePath_r76('plan/plan_fv'); ?>" alt="PLAN" decoding="async">
       <figcaption class="com-cap black">image photo</figcaption>
     </figure>
     <h1 class="com-main_txt m_op">PLAN</h1>
@@ -23,7 +23,7 @@ include(dirname(__FILE__) . '/inc/head.php');
     <div class="intro_type_txt --b1">
       <div class="com-content m_down">
         <figure class="type">
-          <img src="<?php echo getImagePath_r75('plan/a-type_txt'); ?>" alt="A1 TYPE" loading="lazy" decoding="async">
+          <img src="<?php echo getImagePath_r76('plan/a-type_txt'); ?>" alt="A1 TYPE" loading="lazy" decoding="async">
         </figure>
         <p class="com-ttl">上質な心地よさに憩う<br class="_sp">モダンインテリア。</p>
         <p class="com-lead">
@@ -33,13 +33,13 @@ include(dirname(__FILE__) . '/inc/head.php');
       </div>
     </div>
     <figure class="m_down">
-      <img src="<?php echo getImagePath_r75('plan/a_type'); ?>" alt="A1タイプのインテリア" loading="lazy" decoding="async">
+      <img src="<?php echo getImagePath_r76('plan/a_type'); ?>" alt="A1タイプのインテリア" loading="lazy" decoding="async">
       <figcaption class="com-cap"></figcaption>
     </figure>
     <div class="intro_type_txt --b2">
       <div class="com-content m_down">
         <figure class="type">
-          <img src="<?php echo getImagePath_r75('plan/d-type_txt'); ?>" alt="D TYPE" loading="lazy" decoding="async">
+          <img src="<?php echo getImagePath_r76('plan/d-type_txt'); ?>" alt="D TYPE" loading="lazy" decoding="async">
         </figure>
         <p class="com-ttl">悠々とした時間が流れる、<br class="_sp">贅沢な住空間。</p>
         <p class="com-lead">
@@ -49,7 +49,7 @@ include(dirname(__FILE__) . '/inc/head.php');
       </div>
     </div>
     <figure class="m_down">
-      <img src="<?php echo getImagePath_r75('plan/d_type'); ?>" alt="Dタイプのインテリア" loading="lazy" decoding="async">
+      <img src="<?php echo getImagePath_r76('plan/d_type'); ?>" alt="Dタイプのインテリア" loading="lazy" decoding="async">
       <figcaption class="com-cap"></figcaption>
     </figure>
   </section>

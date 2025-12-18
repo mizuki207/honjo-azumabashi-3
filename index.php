@@ -11,19 +11,19 @@ include(dirname(__FILE__) . '/inc/head.php');
   <?php include(dirname(__FILE__) . '/inc/header.php'); ?>
   <main class="main com-main">
     <figure class="main_bg1 m_op">
-        <img src="<?php echo getImagePath_r75('top/top_fv') . '?v=1.0'; ?>" alt="RELUXIA本所吾妻橋Ⅲ" decoding="async">
+        <img src="<?php echo getImagePath_r76('top/top_fv') . '?v=1.0'; ?>" alt="RELUXIA本所吾妻橋Ⅲ" decoding="async">
     </figure>
     <h1 class="com-main_txt visually-hidden">RELUXIA本城吾妻橋Ⅲ</h1>
     <section class="main_content">
       <div class="main_content_walking_time has_ani">
         <p>
-          <img src="<?php echo getImagePath_r75('top/top_Station_Walking_Time'); ?>" alt="本所吾妻橋Ⅲから周辺スポットまでの所要時間" loading="lazy" decoding="async">
+          <img src="<?php echo getImagePath_r76('top/top_Station_Walking_Time'); ?>" alt="本所吾妻橋Ⅲから周辺スポットまでの所要時間" loading="lazy" decoding="async">
         </p>
       </div>
       <div class="facade_wrap">
         <div class="facade_1_wrap">
           <figure class="facade_1 has_ani ">
-            <img src="<?php echo getImagePath_r75('top/facade_1'); ?>" alt="RELUXIA本所吾妻橋Ⅲの外観写真" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('top/facade_1'); ?>" alt="RELUXIA本所吾妻橋Ⅲの外観写真" loading="lazy" decoding="async">
             <figcaption class="com-cap">
               RELUXIA本所吾妻橋Ⅲの外観写真
             </figcaption>
@@ -31,7 +31,7 @@ include(dirname(__FILE__) . '/inc/head.php');
         </div>
         <div class="facade_main">
           <figure class="facade_building has_ani ">
-            <img src="<?php echo getImagePath_r75('top/top_Higashikomagata_Exterior'); ?>" alt="外観完成予想CG" loading="lazy" decoding="async">
+            <img src="<?php echo getImagePath_r76('top/top_Higashikomagata_Exterior'); ?>" alt="外観完成予想CG" loading="lazy" decoding="async">
             <figcaption class="com-cap">
               外観完成予想CG
             </figcaption>
@@ -52,7 +52,7 @@ include(dirname(__FILE__) . '/inc/head.php');
       <div class="main_content_inner">
         <div>
           <h2>
-            <img src="<?php echo getImagePath_r75('top/top_TokyoTradFuture'); ?>" alt="Tokyo Trad Future">
+            <img src="<?php echo getImagePath_r76('top/top_TokyoTradFuture'); ?>" alt="Tokyo Trad Future">
           </h2>
           <p class="com-ttl">
             東京の伝統と革新<br class="_sp">浅草と押上を享受する優越。
@@ -66,21 +66,21 @@ include(dirname(__FILE__) . '/inc/head.php');
           <div class="main_content_images">
             <div class="main_content_image_left">
               <figure>
-                <img src="<?php echo getImagePath_r75('top/top_Asakusa_Station'); ?>" alt="浅草の街並み" loading="lazy" decoding="async">
+                <img src="<?php echo getImagePath_r76('top/top_Asakusa_Station'); ?>" alt="浅草の街並み" loading="lazy" decoding="async">
               </figure>
             </div>
             <div class="main_content_image_right">
               <div class="main_content_image_top">
                 <figure>
-                  <img src="<?php echo getImagePath_r75('top/top_Tokyo_Solamachi'); ?>" alt="東京ソラマチ" loading="lazy" decoding="async">
+                  <img src="<?php echo getImagePath_r76('top/top_Tokyo_Solamachi'); ?>" alt="東京ソラマチ" loading="lazy" decoding="async">
                 </figure>
               </div>
               <div class="main_content_image_bottom">
                 <figure>
-                  <img src="<?php echo getImagePath_r75('top/top_Sensoji_Temple_ThunderGate'); ?>" alt="雷門" loading="lazy" decoding="async">
+                  <img src="<?php echo getImagePath_r76('top/top_Sensoji_Temple_ThunderGate'); ?>" alt="雷門" loading="lazy" decoding="async">
                 </figure>
                 <figure>
-                  <img class="object_style" src="<?php echo getImagePath_r75('top/top_Skytree_Fireworks'); ?>" alt="東京スカイツリーと花火" loading="lazy" decoding="async">
+                  <img class="object_style" src="<?php echo getImagePath_r76('top/top_Skytree_Fireworks'); ?>" alt="東京スカイツリーと花火" loading="lazy" decoding="async">
                 </figure>
               </div>
             </div>

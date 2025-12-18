@@ -1,5 +1,5 @@
 <?php
-// WordPressの環境を読み�む
+// WordPressの環境を読み込む
 require_once($_SERVER['DOCUMENT_ROOT'] . '/wp-load.php');
 
 // エラーチェック *公開時はコメントアウト
@@ -10,6 +10,7 @@ require_once($_SERVER['DOCUMENT_ROOT'] . '/wp-load.php');
 $_url = (empty($_SERVER['HTTPS']) ? 'http://' : 'https://') . $_SERVER['HTTP_HOST'] . $_SERVER["REQUEST_URI"];
 
 // ローカル環境かどうかを判定して適切なパスを設定
+/** @var string WordPressのスタイルシートディレクトリURI */
 $path = get_stylesheet_directory_uri() . '/reluxia/r76';
 
 // external_link
@@ -22,16 +23,25 @@ $path_css   = $path . '/assets/css';
 $path_js    = $path . '/assets/js';
 $path_img   = $path . '/assets/img';
 
+/** @var string ホームURL */
 $path_link  = home_url() . '/reluxia/r76';
 
+/**
+ * HTMLエスケープ関数
+ * @param string $s エスケープする文字列
+ * @return string エスケープされた文字列
+ */
 function h($s)
 {
   return htmlspecialchars($s, ENT_QUOTES, "UTF-8");
 }
 
 
-// 先頭でwebpサポートの判定関数を定義
-function supportsWebp_r75()
+/**
+ * webpサポートの判定関数
+ * @return bool WebPサポートしている場合true
+ */
+function supportsWebp_r76()
 {
   // Accept headerでwebpサポートを確認
   if (isset($_SERVER['HTTP_ACCEPT'])) {
@@ -40,9 +50,14 @@ function supportsWebp_r75()
   return false;
 }
 
-// 画像パスを生成する関数
-function getImagePath_r75($relativePath)
+/**
+ * 画像パスを生成する関数
+ * @param string $relativePath 相対パス（拡張子なし）
+ * @return string 画像のURL
+ */
+function getImagePath_r76($relativePath)
 {
+  /** @var string WordPressのスタイルシートディレクトリURI */
   $path_img = get_stylesheet_directory_uri() . '/reluxia/r76/assets/img';
 
   // サーバーのドキュメントルートからの絶対パスを構築
@@ -57,7 +72,7 @@ function getImagePath_r75($relativePath)
   }
 
   // 2. WebPのチェック（ブラウザがサポートしている場合）
-  if (supportsWebp_r75() && is_file($fullPath . '.webp')) {
+  if (supportsWebp_r76() && is_file($fullPath . '.webp')) {
     return $path_img . '/' . ltrim($relativePath, '/') . '.webp';
   }
 
@@ -73,9 +88,14 @@ function getImagePath_r75($relativePath)
   return $path_img . '/' . ltrim($relativePath, '/') . '.jpg';
 }
 
-// OGP画像用の画像パスを生成する関数（webpを優先、SNSクローラー対応）
+/**
+ * OGP画像用の画像パスを生成する関数（webpを優先、SNSクローラー対応）
+ * @param string $relativePath 相対パス（拡張子なし）
+ * @return string 画像のURL
+ */
 function getOgImagePath_r75($relativePath)
 {
+  /** @var string WordPressのスタイルシートディレクトリURI */
   $path_img = get_stylesheet_directory_uri() . '/reluxia/r76/assets/img';
 
   // サーバーのドキュメントルートからの絶対パスを構築
@@ -99,13 +119,19 @@ function getOgImagePath_r75($relativePath)
   return $path_img . '/' . ltrim($relativePath, '/') . '.jpg';
 }
 
-// OGP画像用の画像パスを生成する関数（getOgImagePath_honjo_azumabashi_3）
+/**
+ * OGP画像用の画像パスを生成する関数（getOgImagePath_honjo_azumabashi_3）
+ * @param string $relativePath 相対パス（拡張子なし）
+ * @return string 画像のURL
+ */
 function getOgImagePath_honjo_azumabashi_3($relativePath)
 {
+  /** @var string WordPressのスタイルシートディレクトリURI */
   $path_img = get_stylesheet_directory_uri() . '/reluxia/r76/assets/img';
 
   // サーバーのドキュメントルートからの絶対パスを構築
   // WordPressの標準関数を使用してリモート環境でも確実に動作
+  /** @var string WordPressのスタイルシートディレクトリの物理パス */
   $baseDir = get_stylesheet_directory() . '/reluxia/r76/assets/img/';
   $fullPath = $baseDir . ltrim($relativePath, '/');
 
@@ -139,16 +165,19 @@ $args = array(
   'posts_per_page' => -1 // すべての投稿を取得
 );
 
+/** @var \WP_Query WordPressクエリオブジェクト */
 $assets_query = new WP_Query($args);
 
 if ($assets_query->have_posts()) {
   while ($assets_query->have_posts()) {
     $assets_query->the_post();
     // パーマリンクを取得
+    /** @var string|false パーマリンク */
     $permalink = get_permalink();
     // r76 を含むパーマリンクかチェック
     if (strpos($permalink, '/r76/') !== false) {
       // ACFフィールドから availability_url を取得
+      /** @var string|false ACFフィールドの値 */
       $temp_url = get_field('availability_url');
       // URLが有効な場合のみ設定
       if (!empty($temp_url) && filter_var($temp_url, FILTER_VALIDATE_URL)) {
